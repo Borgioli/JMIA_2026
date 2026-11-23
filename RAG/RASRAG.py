@@ -168,9 +168,9 @@ df = pd.read_csv(VQA)
 questions = df['Question'].dropna().tolist()
 
 start = time.time()
-selected = []
 
 for idx, query in enumerate(questions, 1):
+    selected = []  # reset per question: otherwise a question with no hits reuses the previous question's context
     inaccurate_asw = []
     query_keyphrase = extract_keyphrase(query)
     print(f"\n⌛ Question {idx}: {query}\nExtracted Keyphrase: {query_keyphrase}")
