@@ -11,6 +11,8 @@ You may find the following documents:
 
 ![plot](./hist_grades.png)
 
+  **Correction, item Q127 (sheet *QA_for_surgeons*, row 129).** When the surgeon set was assembled (May 2025), the question text of Q127 was overwritten with the question of Q123 ("Which arteries supply the lateral hemi-circumference of the nipple–areola complex?"); its reference answer was not changed. The original question is restored in this release: "How is the tumescent injection used during anterior mammary gland tunneling, and what role does electrocautery play in this step?" All generated answers, the blinded sheet (*QA_for_surgeons_blind*), the *mapping* and *Grades* sheets, and the reported results were obtained with the duplicated text, so for Q127 the systems answered Q123's question and were graded against the tumescent-injection reference. Q123 and Q127 are excluded from the RAGAS metrics (Table 1) and from three Table 2 rows; see Table S4 of the paper.
+
 - **ras_qa_rag_eval.xlsx**: This file contains the evaluation results for all models discussed in Table 1. The *retrieved contents* from RASRAG have been removed, as they could be used to reconstruct the full dataset. These tables were generated using the RAGAS framework (see Section 3.1 for more details).
 
 ![plot](./tab1.png)
