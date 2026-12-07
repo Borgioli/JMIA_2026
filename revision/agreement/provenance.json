@@ -1,0 +1,18 @@
+{
+  "analysis": "historical calibrated-score interval agreement",
+  "reported_RASRAG_alpha": 0.793,
+  "reproduced_RASRAG_alpha": 0.7932715013229394,
+  "input_shape": [
+    305,
+    3
+  ],
+  "source_workbook_summary": "Surgical VQA.xlsx, k_alpha_total, Model (Tuned)",
+  "files": {
+    "calibrate_kalpha.py": "28fb656459b9849c24eb11896d3d3be5ee0b71fbb26a8506fac19b0dcb81b545",
+    "rasrag_calibrated_ratings.csv": "fd1171960bf27512e0cdcd551a08d8fae879a1af039563b81261bf62cce0be99",
+    "reported_alpha.csv": "9d754ae51a3f90a8cb4f4edbe1a63f27500866889f70855a7e5b92c1697214a2"
+  },
+  "verification_scope": "Reproduction of the RASRAG point estimate from the saved calibrated matrix. Other coefficients and all confidence intervals are retained from the historical paper summary.",
+  "preprocessing_provenance": "The exact command that transformed the original grades into the saved calibrated matrix has not been recovered.",
+  "ci_provenance": "The historical alpha source has no bootstrap implementation; the original confidence-interval procedure has not been recovered."
+}

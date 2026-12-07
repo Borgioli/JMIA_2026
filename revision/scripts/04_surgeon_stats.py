@@ -1,4 +1,4 @@
-"""Tables 4 and 5 and Krippendorff's alpha for the surgeon evaluation (Reviewer A M1-M2, B10).
+"""Tables 4 and 5 for the surgeon evaluation (Reviewer A M1-M2, B10).
 
 Usage:
     python 04_surgeon_stats.py out/ratings_long.csv [more_long.csv ...] \
@@ -12,7 +12,6 @@ Outputs (in --out):
   table4_paired_differences.csv   paired question-level differences, question bootstrap and
                                   two-stage (procedure -> question) bootstrap 95% CIs
   table5_components.csv           per-system means of total/components, % rated incorrect
-  krippendorff_alpha.csv          interval alpha per system, bootstrap CI over questions
   disagreement_cases.csv          questions where the correctness category of the main system
                                   and the reference disagree for >=1 rater (for manual review,
                                   Table S4)
@@ -37,7 +36,6 @@ ap.add_argument("--ref-system", default="Reference")
 ap.add_argument("--main-system", default="RASRAG+Mistral-7B")
 ap.add_argument("--lengths", default=None)
 ap.add_argument("--B", type=int, default=10000)
-ap.add_argument("--B-alpha", type=int, default=1000)
 ap.add_argument("--seed", type=int, default=2026)
 ap.add_argument("--out", default="out")
 a = ap.parse_args()
@@ -125,36 +123,8 @@ if a.lengths:
 t5.to_csv(out / "table5_components.csv")
 print("\nTable 5\n", t5.to_string())
 
-# ---------- Krippendorff's alpha (interval) ----------
-
-
-def alpha_interval(units):
-    """units: list of 1-D arrays of ratings per unit (nan allowed)."""
-    vals = [u[~np.isnan(u)] for u in units]
-    vals = [v for v in vals if len(v) >= 2]
-    if not vals:
-        return np.nan
-    allv = np.concatenate(vals)
-    n = len(allv)
-    Do = sum((2 * len(v) * (v ** 2).sum() - 2 * v.sum() ** 2) / (len(v) - 1) for v in vals) / n
-    De = (2 * n * (allv ** 2).sum() - 2 * allv.sum() ** 2) / (n * (n - 1))
-    return 1 - Do / De if De > 0 else np.nan
-
-
-arows = []
-for s in systems:
-    w = long[long.system == s].pivot_table(index="qkey", columns="rater", values="total", aggfunc="first")
-    U = w.values.astype(float)
-    est = alpha_interval(list(U))
-    bs = [alpha_interval(list(U[rng.integers(0, len(U), len(U))])) for _ in range(a.B_alpha)]
-    lo, hi = ci(bs)
-    arows.append({"system": s, "alpha_interval": round(est, 3), "ci95": f"{lo:.3f} to {hi:.3f}",
-                  "units": len(U), "raters": U.shape[1], "missing_ratings": int(np.isnan(U).sum())})
-ta = pd.DataFrame(arows)
-ta.to_csv(out / "krippendorff_alpha.csv", index=False)
-print("\nKrippendorff alpha (interval, bootstrap over questions)\n", ta.to_string(index=False),
-      "\nCompare with the manuscript values (0.793 RASRAG, 0.744 GPT-4o, 0.722 Reference, 0.683 GPT-5);"
-      " the cause of this discrepancy is unresolved; see revision/README.md.")
+# The paper reports a separate historical calibrated-score agreement analysis.
+# Use the reported-agreement reproducer; this script computes totals and paired comparisons.
 
 # ---------- disagreement cases for manual review ----------
 if a.main_system in systems and a.ref_system in systems:

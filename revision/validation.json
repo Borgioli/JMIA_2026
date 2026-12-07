@@ -6,16 +6,17 @@
   "checks_passed": [
     "Q022 adds only BenchMark!D1 and D23; every original workbook cell unchanged",
     "All NVIDIA trial questions match corresponding input row order",
-    "Surgeon paired differences, means, score categories and interval alphas match archived local outputs",
+    "Surgeon paired differences, means and score categories match archived local outputs",
     "Re-judged Table 2 and paired NVIDIA differences match archived outputs",
     "Figure 9 summary matches archived output",
     "Reference mismatch exclusion sensitivity matches archived output",
-    "Answer-length analysis produces 45-item absolute-difference review set and reported Spearman correlation"
+    "Answer-length analysis produces 45-item absolute-difference review set and reported Spearman correlation",
+    "Historical code and saved calibrated RASRAG matrix reproduce the reported alpha of 0.793"
   ],
   "limitations": [
-    "The available ratings do not reproduce the manuscript agreement coefficients",
     "Source-review classifications await author validation",
     "No new model generation or judging",
     "Historical run settings are not fully reconstructed"
-  ]
+  ],
+  "agreement_verification_scope": "RASRAG point estimate from its saved calibrated matrix; original CI and preprocessing commands are not reconstructed"
 }

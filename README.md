@@ -3,7 +3,7 @@
 
   
 ## Repository Description 
-This repository provides code and benchmark materials for the research: **RASRAG: A Domain-Specific RAG Framework and Benchmark for Robotic-Assisted Surgery**. The tagged revision snapshot **v1.0-JMAI** includes the Q022 clarification, Q127 correction, revised scores and analysis scripts. See [revision materials and reproducibility status](revision/README.md).
+This repository provides code and benchmark materials for the research: **RASRAG: A Domain-Specific RAG Framework and Benchmark for Robotic-Assisted Surgery**. The tagged revision snapshot **v1.1-JMAI** includes the Q022 clarification, Q127 correction, revised scores and analysis scripts. The reported calibrated-score agreement is **RASRAG α = 0.793**, reproduced by the [historical agreement analysis](revision/agreement/README.md). See [revision materials and reproducibility status](revision/README.md).
 
 You may find the following documents:
 

@@ -1,0 +1,5 @@
+system,alpha_interval,ci95,units,raters,missing_ratings,analysis,verification
+RASRAG+Mistral-7B,0.793,0.715 to 0.865,305,3,0,historical calibrated-score agreement,point estimate reproduced
+Reference,0.722,0.645 to 0.793,305,3,0,historical calibrated-score agreement,historical reported value
+GPT-4o,0.744,0.681 to 0.803,305,3,0,historical calibrated-score agreement,historical reported value
+GPT-5,0.683,0.596 to 0.765,305,3,0,historical calibrated-score agreement,historical reported value

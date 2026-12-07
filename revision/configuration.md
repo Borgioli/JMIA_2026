@@ -4,7 +4,7 @@ This table transcribes the revision manuscript settings and identifies the relea
 
 | Component | Setting | Evidence/location |
 | --- | --- | --- |
-| Code revision | Tag v1.0-JMAI; use git rev-parse v1.0-JMAI^{commit} to obtain its full commit ID | Repository tag |
+| Code revision | Tag v1.1-JMAI; use git rev-parse v1.1-JMAI^{commit} to obtain its full commit ID | Repository tag |
 | Benchmark | 305 evaluation items; Q127 original question restored in QA_for_surgeons; Q022 post-evaluation clarification in BenchMark. The original benchmark stores chapter labels; detailed locators are supplied for the source-review cases. | JMIA.xlsx; source_review/Table_S4_evidence.csv |
 | Source textbook | Ref. (29), online edition on AccessSurgery (McGraw Hill, 2023), chapters accessed 13 September 2024; 30 procedure chapters indexed as published; passages not redistributed | Section 2.1 |
 | Text units | RecursiveCharacterTextSplitter (langchain-text-splitters 0.3.6); STU 1,000 and BTU 10,000 characters, overlap 1 character; text split page by page | Manuscript Section 2.1; chunking source is not included in this tag |
@@ -33,3 +33,7 @@ This table transcribes the revision manuscript settings and identifies the relea
 The May 2025 local retrieval source has BTU definitive threshold 6.5, STU uncertain threshold 2.0 and cap 20, while the released code has 6, 2.5 and 28. The available artifacts do not resolve which version produced every May 2025 answer. The Figure 9 sweep used thresholds 4/2/6/4/2 and κmax 1–30. The original step-2 threshold-grid outputs underlying Figures 7–8 are not included.
 
 The November 2026 re-judging used the corrected first-word handling, RAGAS 0.2.15 AnswerAccuracy, gemma3:27b-it-fp16 and Ollama server 0.40.16. The fixed evaluator is in `../eval/evaluation_RAG_nvidia.py`. Table 2 configurations have five trials; Figure 9 has one per setting. The package reproduces analysis of these stored scores; no new generation or judging was performed for the tag.
+
+## Reported agreement analysis
+
+The paper reports interval Krippendorff alpha on historical calibrated scores. The RASRAG point estimate is 0.793, reproduced from the archived matrix and historical function in `agreement/`. The original totals are used for grade distributions and paired comparisons. See `agreement/README.md` for reproduction coverage.

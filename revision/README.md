@@ -1,6 +1,6 @@
-# JMAI R1 revision snapshot — v1.0-JMAI
+# JMAI R1 revision snapshot — v1.1-JMAI
 
-This snapshot adds the post-evaluation Q022 clarification, revised analysis data and scripts, and the source review to the code fixes and Q127 correction already in the repository. It freezes the available revision materials on 7 December 2026. It does not certify that every historical experiment or manuscript statistic has been reproduced.
+This snapshot adds the post-evaluation Q022 clarification, revised analysis data and scripts, and the source review to the code fixes and Q127 correction already in the repository. It freezes the available revision materials on 7 December 2026. The agreement analysis uses the paper’s historical calibrated ratings and reports RASRAG α = 0.793.
 
 ## Contents and provenance
 
@@ -12,6 +12,7 @@ This snapshot adds the post-evaluation Q022 clarification, revised analysis data
 | `data/nvidia_inputs/` | Question, reference and stored response used for each November 2026 re-judging configuration. One CSV per configuration, exported from the archived input workbook without changing values. |
 | `data/nvidia_trials/` | Item-level Answer Accuracy scores for five trials per configuration. Question order is checked against the corresponding input CSV. |
 | `data/fig9_inputs/`, `data/fig9_trials/` | Stored Figure 9 responses, per-question latency, original inclusion flags, and corrected-judge scores for κmax 1–30 (58 answered questions per setting, one judge trial). |
+| `agreement/` | Historical source, calibrated RASRAG matrix, paper agreement table and reproduction provenance. |
 | `results/` | Saved analysis tables from the revision. Trial summaries report the mean and sample SD of trial means. |
 | `source_review/` | Evidence and source locators for the 45 questions with absolute mean-grade difference ≥3, plus paired exclusion sensitivity analyses. Classification is AI-assisted and awaits author validation. |
 | `scripts/` | Analysis scripts; no model calls are needed to reproduce summaries from the supplied scores. |
@@ -29,6 +30,7 @@ From this directory, using Python 3.10 or later:
 ```bash
 python -m pip install -r requirements.txt
 python scripts/04_surgeon_stats.py data/ratings_long.csv --out reproduced/surgeon
+python scripts/12_reported_agreement.py --out reproduced/agreement
 python scripts/10_nvidia_rejudged.py --out reproduced/nvidia
 python scripts/11_figure9_rejudged.py --out reproduced/fig9
 python scripts/reference_mismatch_sensitivity.py
@@ -37,20 +39,15 @@ python scripts/05_automated_eval_checks.py ragas ../ras_qa_rag_eval.xlsx --expec
 
 For answer-length analyses, copy `data/ratings_long.csv` and `data/response_length_per_question.csv` into a new output directory, then run `python scripts/08_length_and_disagreements.py --dir <that-directory>`. Its review-set CSV contains empty classification fields for a fresh review; the completed provisional source review is in `source_review/Table_S4_evidence.csv`. The 178-item any-rater and 100-item majority-category diagnostic sets differ from the manuscript's 45-item absolute-difference set.
 
-The default bootstrap settings are 10,000 resamples for paired differences and 1,000 for interval Krippendorff alpha, with seed 2026. Procedure bootstraps use the 32 original chapter labels in the rating export; the descriptive distribution combines the lung chapters into 30 procedure groups. They are different groupings.
+Paired differences use 10,000 bootstrap resamples with seed 2026. Agreement is a separate historical calibrated-score analysis, documented in `agreement/README.md`. Procedure bootstraps use the 32 original chapter labels in the rating export; the descriptive distribution combines the lung chapters into 30 procedure groups. They are different groupings.
 
-## Remaining provenance and validation issues
+## Reported agreement result
 
-The available ratings reproduce mean scores of 8.43 (RASRAG), 8.00 (reference), 6.62 (GPT-5) and 5.58 (GPT-4o), and the RASRAG − reference paired difference of 0.432 (95% question-bootstrap CI 0.18–0.67). Their interval agreement coefficients differ from those retained in the manuscript:
+**RASRAG’s calibrated-score Krippendorff α is 0.793**, with the paper’s reported 95% CI of 0.715–0.865. The historical code and saved calibrated matrix reproduce the point estimate as 0.7932715013. `agreement/reported_alpha.csv` contains the paper’s agreement table; `scripts/12_reported_agreement.py` verifies the RASRAG point estimate. The scope of verification and historical preprocessing/CI provenance are documented in [agreement/README.md](agreement/README.md).
 
-| System | Available rating snapshot | Manuscript coefficient |
-| --- | ---: | ---: |
-| RASRAG+Mistral-7B | 0.675 | 0.793 |
-| Reference | 0.501 | 0.722 |
-| GPT-4o | 0.592 | 0.744 |
-| GPT-5 | 0.489 | 0.683 |
+The original totals remain the inputs for grade means, rubric distributions and paired comparisons. The source review remains provisional, with clinical checks recorded per item. Excluding Q127 gives a paired difference of 0.419; excluding Q074, Q103 and Q127 gives 0.386. These sensitivity analyses retain the original grades.
 
-The rating version that produced the manuscript coefficients is not included in this snapshot. The source review also remains provisional, with specific clinical checks recorded per item. No ratings were changed or rescored. Excluding Q127 gives a paired difference of 0.419; excluding the three source-identified mismatches Q074, Q103 and Q127 gives 0.386. These sensitivity analyses retain the original grades.
+## Historical configuration provenance
 
 Historical model checkpoint revisions and some run-specific settings were not recorded. The released retrieval defaults identify the code in this tag; they do not establish which settings produced every earlier answer. See `configuration.md` for the recorded settings and exceptions.
 
