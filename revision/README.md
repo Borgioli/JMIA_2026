@@ -1,0 +1,59 @@
+# JMAI R1 revision snapshot — v1.0-JMAI
+
+This snapshot adds the post-evaluation Q022 clarification, revised analysis data and scripts, and the source review to the code fixes and Q127 correction already in the repository. It freezes the available revision materials on 7 December 2026. It does not certify that every historical experiment or manuscript statistic has been reproduced.
+
+## Contents and provenance
+
+| Path | Contents |
+| --- | --- |
+| `../JMIA.xlsx` | Benchmark, stored model responses, blinded evaluation and historical grades. Q127's question is corrected in `QA_for_surgeons`; Q022's clarification is a separate column in `BenchMark`. |
+| `data/ratings_long.csv` | Available anonymized rating snapshot: 305 questions × four systems × three graders (G1–G3), 3,660 totals. Exported from the study's agreement worksheet; original evaluated question wording retained. |
+| `data/response_length_per_question.csv` | Word counts for the stored responses, in the same 305-question order as the ratings. |
+| `data/nvidia_inputs/` | Question, reference and stored response used for each November 2026 re-judging configuration. One CSV per configuration, exported from the archived input workbook without changing values. |
+| `data/nvidia_trials/` | Item-level Answer Accuracy scores for five trials per configuration. Question order is checked against the corresponding input CSV. |
+| `data/fig9_inputs/`, `data/fig9_trials/` | Stored Figure 9 responses, per-question latency, original inclusion flags, and corrected-judge scores for κmax 1–30 (58 answered questions per setting, one judge trial). |
+| `results/` | Saved analysis tables from the revision. Trial summaries report the mean and sample SD of trial means. |
+| `source_review/` | Evidence and source locators for the 45 questions with absolute mean-grade difference ≥3, plus paired exclusion sensitivity analyses. Classification is AI-assisted and awaits author validation. |
+| `scripts/` | Analysis scripts; no model calls are needed to reproduce summaries from the supplied scores. |
+| `configuration.md` | Settings recorded in the manuscript and released code, with provenance limits. |
+| `manifest.sha256` | Checksums for the files in this revision package (excluding the manifest itself and generated reproduction outputs), plus the root benchmark and evaluation/retrieval code. |
+
+For the three 303-item NVIDIA configurations (GPT-4o, Linq-Embed-Mistral and RASRAG+Mistral-7B), the stored inputs preserve the originally judged response version and exclude Q123/Q127. The other primary configurations contain 305 items; the second-book set contains 50. Trial files retain question and score; the corresponding input CSV stores the response and reference once. These inputs preserve evaluated wording, including Q127's historical mismatch. Use row order within each configuration, not question text alone, as an item key: Q123 and Q127 share a question in the evaluated data. For the 305-item configurations, row 1 is Q001 and row 305 is Q305.
+
+The cookbook, plants and safety rows and the raw threshold-grid runs behind Figures 7–8 are outside this re-judging package. The existing root `ras_qa_rag_eval.xlsx` and `eval/` files remain available for the original RAGAS and NVIDIA analyses. Full textbook corpora and retrieved passages are not included.
+
+## Reproduce the revised analyses
+
+From this directory, using Python 3.10 or later:
+
+```bash
+python -m pip install -r requirements.txt
+python scripts/04_surgeon_stats.py data/ratings_long.csv --out reproduced/surgeon
+python scripts/10_nvidia_rejudged.py --out reproduced/nvidia
+python scripts/11_figure9_rejudged.py --out reproduced/fig9
+python scripts/reference_mismatch_sensitivity.py
+python scripts/05_automated_eval_checks.py ragas ../ras_qa_rag_eval.xlsx --expected-n 303 --out reproduced/ragas
+```
+
+For answer-length analyses, copy `data/ratings_long.csv` and `data/response_length_per_question.csv` into a new output directory, then run `python scripts/08_length_and_disagreements.py --dir <that-directory>`. Its review-set CSV contains empty classification fields for a fresh review; the completed provisional source review is in `source_review/Table_S4_evidence.csv`. The 178-item any-rater and 100-item majority-category diagnostic sets differ from the manuscript's 45-item absolute-difference set.
+
+The default bootstrap settings are 10,000 resamples for paired differences and 1,000 for interval Krippendorff alpha, with seed 2026. Procedure bootstraps use the 32 original chapter labels in the rating export; the descriptive distribution combines the lung chapters into 30 procedure groups. They are different groupings.
+
+## Remaining provenance and validation issues
+
+The available ratings reproduce mean scores of 8.43 (RASRAG), 8.00 (reference), 6.62 (GPT-5) and 5.58 (GPT-4o), and the RASRAG − reference paired difference of 0.432 (95% question-bootstrap CI 0.18–0.67). Their interval agreement coefficients differ from those retained in the manuscript:
+
+| System | Available rating snapshot | Manuscript coefficient |
+| --- | ---: | ---: |
+| RASRAG+Mistral-7B | 0.675 | 0.793 |
+| Reference | 0.501 | 0.722 |
+| GPT-4o | 0.592 | 0.744 |
+| GPT-5 | 0.489 | 0.683 |
+
+The rating version that produced the manuscript coefficients is not included in this snapshot. The source review also remains provisional, with specific clinical checks recorded per item. No ratings were changed or rescored. Excluding Q127 gives a paired difference of 0.419; excluding the three source-identified mismatches Q074, Q103 and Q127 gives 0.386. These sensitivity analyses retain the original grades.
+
+Historical model checkpoint revisions and some run-specific settings were not recorded. The released retrieval defaults identify the code in this tag; they do not establish which settings produced every earlier answer. See `configuration.md` for the recorded settings and exceptions.
+
+## Validation of this snapshot
+
+The packaged surgeon-statistics, corrected NVIDIA summary, Figure 9 summary and reference-mismatch sensitivity scripts were run on the supplied inputs. Their saved numerical tables match the corresponding revision outputs. The original Q022 question, all historical responses and grades, and every other pre-existing benchmark cell are preserved relative to the parent revision. Q022 adds only its clarification header and text.

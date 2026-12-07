@@ -1,0 +1,405 @@
+Chapter,Question,Answer_Surgeon,Answer_Model,original_filter,retrieval_time_sec,generation_time_sec,total_latency_sec
+Selective Nissen Fundoplication,What is one of the reasons for dysphagia after a Nissen fundoplication?,One of the main reasons for dysphagia is a tight wrap.,"One of the main reasons for dysphagia (difficulty swallowing) after a laparoscopic Nissen fundoplication is due to a tight wrap around the stomach, which can cause the stomach muscles to become overactive, leading to difficulty in swallowing.",1,0.6445550918579102,1.005181431770325,1.649736523628235
+Heller Myotomy with Modified Dor Fundoplication,What is the medical definition of achalasia?,Achalasia is a primary esophageal motility disorder characterized by the absence of relaxation of the inferior esophageal sphincter and lack of esophageal peristalsis in response to swallowing.,"Achalasia is a rare neurological disorder characterized by difficulty swallowing (dysphagia) due to abnormal muscle contractions in the esophagus. The primary symptoms include:
+
+1. **Difficulty swallowing**: Food may get stuck in the throat or be forced down into the stomach.
+2. **Regurgitation**: Food can come back up into the mouth.
+3. **Weight loss**: Malnutrition can occur due to inadequate food intake.
+
+The condition is often associated with other conditions such as gastroesophageal reflux disease (GERD), Parkinson's disease, and multiple sclerosis. Treatment options vary depending on the severity of the condition, but they typically involve medications that relax the muscles in the esophagus, as well as lifestyle changes like avoiding spicy foods and drinking plenty of water.",0,3.872958660125733,1.008290207386017,4.881248867511749
+Heller Myotomy with Modified Dor Fundoplication,How is the preoperative evaluation of achalasia performed?,"Preoperative evaluation of these patients must include a high-resolution manometry, barium esophagogram, computed tomography scan, and upper endoscopy.","The preoperative evaluation for achalasia typically involves a comprehensive assessment to determine the severity of symptoms, identify potential causes, and plan the most effective treatment approach. Here's a general outline:
+
+1. **Medical history**: A thorough review of the patient's medical history, including any previous surgeries or conditions that may be relevant.
+2. **Symptom evaluation**: The patient's symptoms, such as difficulty swallowing (dysphagia), regurgitation of food, and chest pain, are assessed and documented.
+3. **Physical examination**: A physical examination is conducted to assess the patient's overall health, including vital signs, neck mobility, and respiratory function.
+4. **Neurological examination**: A neurological examination is performed to evaluate the patient's reflexes, muscle strength, and coordination.
+5. **Swallowing study**: A swallow study, also known as a videofluoroscopic swallow study (VFSS) or esophageal manometry, is usually performed to:
+	* Evaluate the esophagus and upper gastrointestinal tract for any abnormalities.
+	* Assess the motility of the esophagus, which can help diagnose achalasia.
+6. **Endoscopy**: An endoscopy may be performed to visualize the esophagus and upper",0,4.496384143829346,0.7780119061470032,5.274396049976349
+Heller Myotomy with Modified Dor Fundoplication,What is the typical length and anatomical extent of the myotomy performed during a Heller myotomy?,The myotomy is extended proximally for approximately 7-9 cm above the esophagogastric junction and distally for 2-3 cm onto the gastric wall.,The typical length of the myotomy performed during a Heller myotomy is approximately 7-9 cm above the esophagogastric junction and 2-3 cm distally onto the gastric wall.,1,3.762676239013672,1.005181431770325,4.767857670783997
+Sleeve Gastrectomy,"What is the role of the assistant during laparoscopic stapling in sleeve gastrectomy, and how should the stapler be positioned?","The assistant surgeon at the bedside should introduce the stapler using the more right-sided port, which is a 12-mm size. The stapler is positioned 4-6 cm from the pylorus, at an oblique angle, and parallel to the bougie as per the guidance of the console surgeon.","During laparoscopic stapling in sleeve gastrectomy, the assistant's role is crucial. They typically assist the surgeon in positioning the stapler, particularly when it comes to the right-sided port (12mm). 
+
+To position the stapler correctly, the assistant should:
+
+- Introduce the stapler using the more right-sided port (12mm), 
+- Position the stapler 4-6 cm from the pylorus, 
+- At an oblique angle, 
+- Parallel to the bougie as guided by the console surgeon. 
+
+This ensures that the stapler is placed in the correct location to minimize complications such as narrowing at the incisura and facilitate efficient stapling.",1,0.6662344932556152,0.7780119061470032,1.444246399402618
+Sleeve Gastrectomy,What is necessary to be done to accommodate the size of the robotic stapler during sleeve gastrectomy?,It is necessary to upsize the R1 8-mm port to 12 mm to fit the size of the robotic stapler.,"To accommodate the size of the robotic stapler during sleeve gastrectomy, the following steps need to be taken:
+
+1. **Upsize the R1 8mm port**: Increase the size of the robotic stapler port (R1) to 12 mm to fit the robotic stapler.
+2. **Positioning of the robotic stapler**: Position the robotic stapler at 4-6 cm from the pylorus at an oblique angle and parallel to the bougie, similar to the laparoscopic technique.
+3. **Adjustments to the stapling technique**: Adjust the stapling technique to accommodate the larger stapler size, taking into account the increased distance between the stapler and the pylorus.
+4. **Use of a longer stapler shaft**: Use a longer stapler shaft to ensure adequate access to the area where the stapler will be placed.
+5. **Consideration of alternative ports**: Consider using alternative ports, such as a 12mm assistant trocar, to position the robotic stapler closer to the midline and on a lower site in relation to the line of the robotic ports.
+
+By taking these steps, surgeons can ensure that the robotic stapler fits comfortably and safely during sleeve gastrectomy, reducing the risk of complications.",1,0.8964107036590576,1.008290207386017,1.904700911045074
+Roux-en-Y Gastric Bypass,What is the recommended gastric pouch length during Roux-en-Y gastric bypass to minimize the risk of marginal ulcers?,The ideal length of the gastric pouch should be between 4 and 5 cm.,The recommended gastric pouch length during Roux-en-Y gastric bypass surgery is typically between 4 and 5 cm.,1,0.5092484951019287,0.7780119061470032,1.287260401248932
+Roux-en-Y Gastric Bypass,What is the key to avoiding anastomotic complications in a Roux-en-Y gastric bypass?,The key to avoiding anastomotic complications is to create a well-perfused and tension-free gastrojejunal anastomosis.,The key to avoiding anastomotic complications in a Roux-en-Y gastric bypass is creating a well-perfused and tension-free gastrojejunal anastomosis. This involves assessing adequate perfusion using ICG fluorescence and taking steps to minimize tension in the anastomosis by dividing the thicker greater omentum with a vessel sealer when necessary.,1,0.9410350322723388,0.7780119061470032,1.719046938419342
+Roux-en-Y Gastric Bypass,Why should the mesenteric gaps be closed in a Roux-en-Y gastric bypass?,Closure of mesenteric gaps is key for postoperative internal hernia prevention (a frequent cause of urgent reoperation after RYGB).,"The mesenteric gaps should be closed in a Roux-en-Y gastric bypass because it provides additional support and protection against internal hernias, which are a common complication that can occur after this type of surgery.
+
+Internal hernias happen when there's a weakness or gap in the tissue that connects the stomach to the intestines, allowing intestine to protrude through the weakened area. This can lead to serious complications such as bowel obstruction, infection, or even rupture.
+
+In a Roux-en-Y gastric bypass, the surgeon creates a new route for food to pass from the stomach to the small intestine by connecting the stomach directly to the small intestine using a piece of intestine called the Roux. However, this new route can create a weak spot in the tissue that connects the stomach to the intestines, making them more susceptible to internal hernias.
+
+By closing the mesenteric gaps, surgeons can help prevent these hernias from forming and reduce the risk of complications associated with them.",1,0.5473165512084961,1.008290207386017,1.555606758594513
+Roux-en-Y Gastric Bypass,Why is intraoperative esophagogastroscopy performed during Roux-en-Y gastric bypass?,An intraoperative esophagogastroscopy is performed to check the anastomosis for bleeding or leaks.,"Intraoperative esophagogastroscopy (IEG) is a crucial procedure that's often performed during Roux-en-Y gastric bypass surgery. The main reason for this is to assess the integrity of the gastroesophageal junction (GEJ), which is the area where the esophagus meets the stomach.
+
+During the surgery, surgeons need to ensure that there are no leaks or tears in the GEJ, particularly at the anastomosis site (where the stomach is connected to the small intestine). If the GEJ is compromised, it can lead to leakage of digestive enzymes into the abdominal cavity, causing severe complications such as:
+
+1. **Perforation**: A hole in the wall between the stomach and the small intestine, allowing digestive juices to leak out.
+2. **Abscess formation**: An accumulation of pus in the abdominal cavity, which can be life-threatening.
+3. **Bleeding**: Excessive bleeding from the anastomosis site.
+
+By performing IEG during the surgery, surgeons can:
+
+1. **Identify any leaks or tears** in the GEJ.
+2. **Assess the integrity of the anastomosis site**, ensuring that it's secure and functional.
+3. **Make necessary repairs** to prevent further complications.
+
+",0,3.931437730789185,1.008290207386017,4.939727938175201
+Small Bowel Resection,How is the area of resection established in small bowel resections?,The area of resection is established following oncological principles of about 5-10 cm proximally and distally. Free margins and an average of 8-10 lymph nodes should be included in the specimen.,"The area of resection in small bowel resections is typically defined using imaging techniques such as:
+
+1. Angiography: This involves injecting a contrast agent into the blood vessels to visualize them.
+2. Videocapsule endoscopy: A flexible tube with a camera attached is inserted through the mouth or rectum to visualize the inside of the small intestine.
+3. Double-balloon enteroscopy: A flexible tube with a camera and biopsy instruments is inserted through the mouth or rectum to visualize the inside of the small intestine.
+4. Laparoscopic sonography: An ultrasound probe is used to create images of the abdominal cavity, including the small intestine.
+
+These imaging techniques help surgeons to identify the location of the tumor or lesion within the small bowel, allowing for precise dissection and resection of the affected area.",1,4.194977521896362,0.7780119061470032,4.972989428043365
+Small Bowel Resection,How can you restore intestinal continuity after a small bowel resection?,"Restoring intestinal continuity after small bowel resection can be performed in several ways, including intra- versus extracorporeal anastomosis, side-to-side versus end-to-end reconstruction, stapling versus hand-sewn technique, and iso- versus antiperistaltic anastomosis.","To restore intestinal continuity after a small bowel resection, you should perform the following steps:
+
+1. **Lay the bowel stumps overlapping**: Place the bowel stumps side by side, ensuring they are aligned correctly.
+2. **Use an atraumatic grasper to hold the bowel in place**: This will prevent any movement or twisting during the procedure.
+3. **Place a stay suture to secure the bowel**: Use a stay suture to keep the bowel in position with the correct orientation.
+4. **Perform small enterotomies at the antimesenteric border**: Make small incisions (enterotomies) at the edge of each bowel stump to allow for easy manipulation.
+5. **Introduce a linear stapler**: Gently introduce a linear stapler into the small bowel, taking care not to touch any surrounding structures.
+6. **Manipulate the bowel with atraumatic robotic forceps**: Carefully guide the stapler through the bowel using atraumatic robotic forceps, positioning it onto the stapler.
+7. **Close the stapler**: Once the stapler is closed, inspect the area to ensure there are no other structures caught in between.
+8. **Verify proper alignment and closure**: Double-check that the bowel is properly",1,0.5129237174987793,1.005181431770325,1.518105149269104
+Kidney Transplant,What are the recommended instruments for kidney transplantation?,"30 degrees and 0 degrees scopes, Cadiere forceps, fenestrated bipolar forceps, permanent monopolar cautery hook, large clip applier (Hem-o-lok®), large needle driver, black diamond micro forceps, Potts scissors, round-tip scissors, robotic bulldog vascular clamps.","The recommended instruments for kidney transplantation include:
+
+**Robotic Instruments:**
+
+* 30°, 0° scope Cadière forceps
+* Fenestrated bipolar forceps
+* Permanent monopolar cautery hook
+* Large clip applier (Hemolok clips)
+* Large needle driver
+* Black diamond micro forceps
+* Potts scissors
+* Roundtip scissors
+* Robotic bulldog vascular clamps
+* Microvascular clamps (Scanlan Reliance)
+
+**Laparoscopic Instruments:**
+
+* Needle drivers
+* Scissors
+* Graspers
+* Large clip applier (Hemolok clips)
+* Suctionirrigation
+* GelPort Bulldog clamps
+* Suture passer
+
+**Additional Materials:**
+
+* Gauzes
+* Sponges
+* Vessel loops
+* Medium-large clips
+* Sutures:
+	+ ProleneTM 30, 40, 50, and 60
+	+ VicrylTM 30, 0
+	+ MonocrylTM 50
+	+ GoreTex 40 and 50
+	+ PDSTM 30, 40, 50, and 1
+
+Note that these instruments may vary depending",1,0.7290141582489014,1.008290207386017,1.737304365634918
+Kidney Transplant,How is the external iliac artery dissected and mobilized up to the inguinal ligament during kidney transplant?,"Dissection starts from the origin of the artery to the inguinal ligament using hook cautery and bipolar forceps. The artery is mobilized, avoiding direct grasping, and a vessel loop is used for retraction. Hyperplastic lymph nodes may be removed to improve exposure.","The external iliac artery is dissected and mobilized up to the inguinal ligament in the context of a kidney transplant using a technique involving the use of monopolar hooks and bipolar forceps. To avoid direct contact with the arterial wall, which can be calcified and fragile, the dissection is typically performed with the help of these specialized instruments. Additionally, the removal of any surrounding lymph nodes that may be enlarged or hyperplastic can sometimes be necessary to facilitate better access to the artery.",1,2.147450685501098,1.005181431770325,3.152632117271424
+Pancreas Transplant,What is the only exclusion criterion to perform a robotic pancreas transplantation?,"Severe atherosclerosis of the recipient iliac vessels, but also a hostile abdomen is a relative contraindication.","The only exclusion criterion for performing a robotic pancreas transplantation, aside from the classic absolute contraindications mentioned in Table 481, is severe atherosclerosis of the recipient's iliac vessels.",1,1.731970310211182,1.005181431770325,2.737151741981506
+Pancreas Transplant,What is done after the graft is revascularized during exocrine drainage in pancreas transplantation?,By a side-to-side duodenoenterostomy using a jejunal loop.,"After the graft is revascularized during exocrine drainage in pancreas transplantation, a jejunal loop (at least 80 cm from the ileocecal valve) is brought down to the level of the graft duodenum to perform a side-to-side duodenoenterostomy.",1,3.702902793884277,0.7780119061470032,4.48091470003128
+Living Donor Hepatectomy,What is the patient position during robotic donor hepatectomy?,The patient is placed supine in the French position with 30-40 degrees reverse Trendelenburg and the right shoulder slightly elevated (15-20 degrees).,"During robotic donor hepatectomy, the patient is typically positioned in the French position with a 30-40° reverse Trendelenburg angle, and the right shoulder is elevated by 15-20 degrees.",1,0.6910383701324463,1.005181431770325,1.696219801902771
+Living Donor Hepatectomy,How is the bile duct anatomy identified before transecting the right hilar plate in living donor hepatectomy?,By using indocyanine green (ICG) fluorescence imaging in real-time with the Firefly mode.,"In the given information, it appears that the bile duct anatomy is identified through the use of intraoperative cholangiography (ICG), specifically da Vinci Firefly TM mode. This allows the surgeon to visualize the bile ducts and their confluence with other structures like the common hepatic duct.",1,0.9144494533538818,0.7780119061470032,1.692461359500885
+Living Donor Hepatectomy,What solution is used for graft perfusion on the back table during a living donor hepatectomy?,"Histidine tryptophan ketoglutarate (HTK, Custodiol).","Histidine tryptophan ketoglutarate (HTK) solution (Custodiol®), also known as perfusion fluid, is used for graft perfusion during a living donor hepatectomy.",1,0.6302406787872314,1.008290207386017,1.638530886173248
+Living Donor Hepatectomy,How is the donor bile duct stump closed during living donor hepatectomy?,With interrupted monofilament PDS (TM) 6-0 stitches.,"During living donor hepatectomy, the donor bile duct stump is typically closed using the Pfannenstiel incision method. This involves making a vertical incision just below the skin, usually about 2-3 cm long, and then making a horizontal incision through the liver tissue to access the bile duct stump. The surgeon will then carefully close the bile duct stump using sutures or staples, taking care to ensure that it is securely tied off to prevent leakage of bile into the abdominal cavity.",1,0.5903892517089844,1.008290207386017,1.598679459095001
+Gasless Transaxillary Thyroidectomy,"How is patient positioning modified in gasless transaxillary thyroidectomy when shoulder elevation is limited, such as in obese patients?","In patients with difficulty raising the shoulder, such as those with obesity, the shoulder should be elevated to expose the axilla on the side of the lesion. The elbow is then flexed at 90 degrees, and the arm is padded and secured over the forehead. This modified position helps prevent transient brachial plexus traction injuries.","In gasless transaxillary thyroidectomy, when the shoulder elevation is limited due to obesity or other reasons, the patient's arm is typically positioned differently.
+
+The standard position for gasless transaxillary thyroidectomy involves elevating the arm homolateral to the lesion, as mentioned earlier. However, in cases where the shoulder cannot be elevated properly, the arm may be positioned in a modified way:
+
+*   The arm is often flexed at a 90-degree angle.
+*   The elbow is bent at a 90-degree angle.
+*   The arm is padded and fixed to an arm board overlying the forehead.
+*   The patient's arm is also secured to an arm board under their head to prevent it from being dislodged during surgery.
+
+This modified position helps to avoid transient traction injuries of the brachial plexus (neuropraxia) and provides better access to the thyroid gland.",1,1.104857683181763,1.005181431770325,2.110039114952087
+Gasless Transaxillary Thyroidectomy,How is the working space created during the initial phase of gasless transaxillary thyroidectomy?,"In the initial phase of robotic thyroidectomy, the working space is created using electrocautery to dissect the anterior surface of the pectoralis major muscle from the axilla to the clavicle and sternal notch. A subplatysmal skin flap is then created, extending beyond the clavicle to the bifurcation of the sternocleidomastoid (SCM) muscle, exposing the posterior neck area for optimal access during the robotic procedure.","The working space is created during the initial phase of gasless transaxillary thyroidectomy by creating a direct visualization pathway using electrocauterization over the anterior surface of the pectoralis major muscle and the clavicle from the axilla to the midline of the anterior neck. This creates a clear line of sight to the patient's anatomy, allowing for precise dissection and removal of tissue.",1,1.208910703659058,1.005181431770325,2.214092135429382
+Gasless Transaxillary Thyroidectomy,What are the dissection steps after exposing the posterior neck in gasless transaxillary thyroidectomy?,"After exposing the posterior neck, the next steps in the robotic thyroidectomy procedure involve precise dissection. The avascular space between the two heads of the sternocleidomastoid (SCM) muscle is identified and carefully dissected. Next, the omohyoid muscle is mobilized to create additional space. The carotid sheath and internal jugular vein (IJV) are then separated from the strap muscles to enhance exposure of the thyroid area. Finally, the thyroid gland is fully exposed, completing the preparation for the robotic thyroidectomy.","After exposing the posterior neck in a gasless transaxillary thyroidectomy, the dissection steps would involve:
+
+1. **Soft tissue detachment**: Continuing the dissection from where it was started, detaching soft tissues and lymph nodes from the lateral border of the sternohyoid muscle, the submandibular gland, the anterior surface of the carotid artery, and the internal jugular vein (IJV).
+
+2. **Redocking**: Redocking the specimen tissue to better expose the level II area, which involves pulling the tissue inferolaterally to detach the soft tissues and lymph nodes from the lateral border of the sternohyoid muscle, the submandibular gland, the anterior surface of the carotid artery, and the internal jugular vein (IJV).
+
+These steps allow for a more thorough examination of the lymph nodes in the level II area before proceeding with the final dissection steps.",1,1.434627294540405,1.005181431770325,2.43980872631073
+Gasless Transaxillary Thyroidectomy,What increases the risk of superior laryngeal nerve injury during upper pole dissection in gasless transaxillary thyroidectomy?,The risk of injury to the superior laryngeal nerve is higher if the dissection of the upper pole is performed above the point where the superior thyroid artery and vein merge.,"The correct answer to this question would be:
+
+B, C.
+
+Explanation:
+- Option B ""Countertraction of the upper pole of the thyroid gland"" can increase the risk of superior laryngeal nerve injury because it involves pulling on the gland, which may cause stretching or compression of the nerve.
+- Option C ""Ligation of the superior thyroid vessels"" also poses a risk of superior laryngeal nerve injury since the vessels are close to the nerve's path.",1,0.8113770484924316,1.005181431770325,1.816558480262756
+Nipple-Sparing Mastectomy,What robotic instruments are commonly used in nipple-sparing mastectomy?,"The most used robotic instruments include a 0 degrees or 30 degrees scope, monopolar curved scissors or a cautery spatula/sealer for monopolar cautery, and ProGrasp or Cadiere forceps as graspers. For bipolar cautery, fenestrated or Maryland bipolar forceps are typically used.","In nipple-sparing mastectomy, the following robotic instruments are commonly used:
+
+1. **Monopolar Cautery**: 
+   - Monopolar curved scissors or permanent cautery spatula/vessel sealer.
+   - These instruments help minimize vascular compromise to the nipple skin.
+
+2. **Grapser**:
+   - ProGrasp forceps or Cadiere forceps.
+   - These grasper tools assist in precise dissection and suturing during the procedure.
+
+3. **Bipolar Cautery**:
+   - Fenestrated bipolar forceps or Maryland bipolar forceps.
+   - These bipolar instruments provide effective cauterization without causing excessive heat damage to surrounding tissues.
+
+4. **Suction Irrigation**:
+   - Supplemental suction irrigation helps remove excess blood and debris, reducing the risk of infection and promoting healing.
+
+5. **Supplemental Materials**:
+   - Monoport device: Access Transformer OCTO.
+   - OCTO gauzes, sponges, drain blunts, tunnellers, and metzenbaum scissors.
+   - Endobags: Sutures such as VicrylTM 20; MonocrylTM 30 and 40.
+   - These materials aid in maintaining hemostasis",1,1.511440515518188,1.008290207386017,2.519730722904205
+Nipple-Sparing Mastectomy,Is nipple-sparing mastectomy using robotic devices approved by the FDA?,"No, the FDA issued a statement indicating that the safety and effectiveness of robotic devices for mastectomy have not been established or approved.","No, nipple-sparing mastectomy using robotic devices is not currently approved by the FDA. According to the text, the FDA has warned that the safety and effectiveness of robotic devices for mastectomy have not been established.",1,1.428426742553711,1.005181431770325,2.433608174324036
+Nipple-Sparing Mastectomy,"What is the recommended CO₂ insufflation pressure after assembling the surgical access port in nipple-sparing mastectomy, and what pitfalls might arise from using higher pressures?","After inserting and assembling the surgical access port, CO2 should be insufflated at 8 mm Hg to create the working space. Higher pressures can cause subcutaneous emphysema, which resolves on its own but may be uncomfortable.","The recommended CO2 insufflation pressure after assembling the surgical access port in nipple-sparing mastectomy is 8 mm Hg. 
+
+Pitfalls that may arise from using higher CO2 pressure include:
+
+1. Subcutaneous emphysema: Higher CO2 pressure could lead to subcutaneous emphysema, which may resolve spontaneously but can cause discomfort.
+2. Unpleasantness: Higher CO2 pressure may result in unpleasant symptoms such as pain or discomfort at the incision site.",1,0.6743612289428711,1.008290207386017,1.682651436328888
+Nipple-Sparing Mastectomy,What are the primary implant placement options for different reconstructions in Nipple-Sparing Mastectomy?,"Prepectoral placement is most common and done manually through the lateral incision. For retropectoral placement, the pectoralis major is lifted with a retractor to create a submuscular pocket, as gas pressure alone is insufficient.","In nipple- sparing mastectomy (NSM), also known as reduced invasive mastectomy or modified radical mastectomy with preservation of the nipple-areola complex, several implant placement options are considered to achieve optimal outcomes. Here are some of the primary implant placement options:
+
+1. **Subglandular Implants**: These implants are placed under the skin but remain within the breast tissue. They are often used in NSM due to their ability to provide a natural look and feel.
+2. **Gummy Bear Implants**: Also known as silicone gel implants, these are filled with a type of silicone gel that provides a firm, natural texture. They are commonly used in NSM due to their excellent shape retention and ability to mimic the natural feel of the breast tissue.
+3. **Silicone Gel Implants**: Similar to gummy bear implants, these are filled with a type of silicone gel that provides a firm, natural texture. However, they may be more prone to capsular contracture than gummy bear implants.
+4. **Saline Implants**: These implants are filled with a sterile saline solution and do not contain any silicone. They are often used in NSM due to their lower cost and ease of use.
+
+When choosing an implant placement option for NSM,",0,4.622645854949951,1.005181431770325,5.627827286720276
+Extended Thymectomy for Myasthenia Gravis and Thymoma,Why is the left-sided approach considered more rational for thymectomy?,"Because of the thymus anatomy and its variations - the left lobe is almost always larger and often extends laterally beyond the left phrenic nerve, making the left-sided approach more effective for complete resection.","The left-sided approach is considered more rational for thymectomy because it reduces the risk of complications associated with the right-sided approach, such as:
+
+1. Increased risk of pneumothorax due to the proximity of the right lung to the surgical site.
+2. Potential damage to the inferior vena cava and right atrium, leading to reduced venous return and decreased cardiac output.
+3. Higher risk of bleeding due to the presence of the right subclavian artery and its branches.
+
+By taking the left-sided approach, surgeons can minimize these risks and ensure a safer and more effective procedure.",1,1.197134733200073,0.7780119061470032,1.975146639347076
+Extended Thymectomy for Myasthenia Gravis and Thymoma,Where are trocars typically placed for a left-sided thymectomy approach?,They are usually placed between the 3rd and 5th intercostal spaces along the submammary fold.,"For a left-sided thymectomy approach, the trocars are typically placed between the 4th and 6th intercostal spaces along the subclavicular fold, rather than the submammary fold. This placement allows for adequate exposure while minimizing the risk of complications associated with placing them in the submammary fold.",1,0.5056400299072266,1.005181431770325,1.510821461677551
+Radical Esophagectomy with Extended Mediastinal Lymphadenectomy,What conditions should be excluded from the indications for radical esophagectomy (RE) in patients with esophageal cancer?,"Contraindications for robotic esophagectomy include clinical T4 tumors, severe intrathoracic adhesions, and failure of one-lung ventilation.","Excluded conditions from the indications for Radical Esophagectomy (RE) include:
+
+- Clinical T4 tumor
+- Severe intrathoracic adhesions
+- Lung ventilation failure",1,0.6618502140045166,1.005181431770325,1.667031645774841
+Radical Esophagectomy with Extended Mediastinal Lymphadenectomy,What tools are used to mobilize the medial aspect of the lymphatic chain in radical esophagectomy?,Intermittent intraoperative neuromonitoring and yellow Vessel Loops for marking the cranial margin of station 101L.,"In a radical esophagectomy, the medial aspect of the lymphatic chain is often mobilized using various techniques. Here are some common tools used:
+
+1. **Lymph node dissection**: The surgeon carefully dissectes the lymph nodes along the lateral margin of the esophagus, taking care not to damage the surrounding tissues.
+2. **Dissection with a scalpel or electrocautery**: A sharp scalpel or electrocautery unit is used to dissect the lymph nodes and surrounding tissue, helping to release adhesions and improve access to the lymphatic vessels.
+3. **Ligation of lymphatic vessels**: The surgeon may use ligating clips or ties to occlude any lymphatic vessels that are found in close proximity to the surgical site.
+4. **Use of lymphatic preservation techniques**: Some surgeons employ techniques like ""lateral lymphadenectomy"" or ""medial lymphadenectomy"", where they selectively remove lymph nodes from the medial aspect of the lymphatic chain while preserving other structures.
+
+It's worth noting that these techniques may vary depending on the specific surgical approach, patient anatomy, and surgeon preference.",0,3.919902801513672,1.008290207386017,4.928193008899688
+Radical Esophagectomy with Extended Mediastinal Lymphadenectomy,How is trocar placement planned using anatomical landmarks in Radical Esophagectomy?,The trocar placement is planned by marking the center of the parallelogram formed by the subscapular angle line (SAL) and the anterior axillary line (AAL) between the 2nd and 12th ribs as 'S' (scope).,"In Radical Esophagectomy, the trocar placement is planned using anatomical landmarks such as the ""S"" (scope) mark, the subscapular angle line (SAL), and the anterior axillary line (AAL). 
+
+Here's how it works:
+
+- The ""S"" mark is located between the 2nd and 12th ribs, specifically on the straight line through the ""S"" and the 3rd intercostal space behind the AAL.
+- The subscapular angle line (SAL) is also defined by marking the center of the parallelogram formed by the SAL and the anterior axillary line (AAL) between the 2nd and 12th ribs.
+- The anterior axillary line (AAL) is typically located at the level of the mid-clavicular line, about 4-5 inches above the clavicle.
+- The ""S"" mark serves as a reference point for placing the trocars, while the SAL and AAL provide additional landmarks for precise placement.
+
+By using these anatomical landmarks, surgeons can accurately plan the placement of the trocars, taking care to avoid critical structures such as nerves, blood vessels, and organs.",1,1.382739543914795,1.005181431770325,2.38792097568512
+Splenectomy,What is the proper technique for controlling the splenic artery during splenectomy?,"The proper technique for controlling the splenic artery involves selecting the most distal portion of the artery that is easily identifiable for preliminary control. A careful dissection is performed along the artery using a monopolar hook at a right angle, and a vessel loop is placed around the artery to allow better manipulation, retraction, and potential clamping.","To properly control the splenic artery during splenectomy, follow these steps:
+
+1. **Carefully dissect the splenic artery from its origin**: Identify the correct location of the splenic artery's origin, which is typically near the neck of the pancreas.
+2. **Use a monopolar hook as a right angle**: Employ a monopolar hook to perform the dissection, ensuring a precise and controlled approach.
+3. **Place a vessel loop around the vessel**: Position a vessel loop around the splenic artery to facilitate manipulation, retraction, and potential clamping.
+4. **Apply a bulldog clamp**: If necessary, place a bulldog clamp around the proximal portion of the splenic artery to control bleeding.
+5. **Minimize unnecessary clamping**: Be cautious not to completely occlude the splenic artery, as it has a significant collateral circulation that can help reduce bleeding.
+6. **Consider additional techniques**: In some cases, other methods like clipping or ligating may be employed to control bleeding, but these should be used judiciously and only when necessary.
+
+By following these steps, you can effectively manage the splenic artery during splenectomy and minimize complications.",1,1.739303112030029,1.008290207386017,2.747593319416046
+Splenectomy,What anatomical challenges should be considered during the splenic artery control?,"Anatomical challenges include the splenic artery being kinked, tortuous, and potentially disappearing behind the pancreatic tail, which can complicate the procedure.","During the splenic artery control, several anatomical challenges should be considered:
+
+1. **Location**: The splenic artery originates from the celiac trunk, which lies behind the stomach and the first part of the duodenum. It passes through the lesser curvature of the stomach and then ascends along the anterior surface of the stomach.
+
+2. **Retroperitoneal space**: The splenic artery runs through a narrow retroperitoneal space, making it challenging to visualize and access without proper dissection techniques.
+
+3. **Collateral circulation**: The splenic artery has strong collateral circulation, including short gastric and intrapancreatic vessels, which can make effective clamping difficult.
+
+4. **Anatomical variation**: There can be variations in the location and course of the splenic artery, particularly in individuals with certain medical conditions or those who have undergone previous surgeries.
+
+5. **Depth and proximity to surrounding structures**: The splenic artery is located close to other important structures such as the pancreas, stomach, and liver, requiring careful dissection and planning to avoid damage to these structures.
+
+6. **Difficulty in identifying the origin**: As mentioned earlier, the splenic artery's origin can be tricky to identify due to the presence of bulky retroperitoneal tissue",1,1.227326393127441,1.005181431770325,2.232507824897766
+Pancreaticoduodenectomy,How are the robotic cannulas and the endoscope placed for pancreaticoduodenectomy?,"The standard setup includes six cannulas: four 8-mm robotic ports and two 10-12-mm assistant ports. The robotic ports are aligned in a straight line, approximately 2 cm above the transverse umbilical line. The camera is usually placed in the right paraumbilical port to offer the best view of the superior mesenteric vein (SMV) and the right side of the portal vein. The assistant ports are located in the lower quadrants on either side of the midline, spaced apart to enable smooth assistant interaction without crowding the robotic arms.","For a pancreaticoduodenectomy, which is also known as the Whipple procedure, the robotic cannulas and the endoscope are typically placed in a specific manner.
+
+Firstly, the robotic cannulas are usually positioned along a straight line 6-12 cm above the umbilicus, depending on the patient's body habitus. This allows for optimal access to the pancreas, duodenum, and bile ducts.
+
+As for the endoscope, it is typically inserted through a 30° scope, which is then attached to the robotic arm. The endoscope is advanced through the abdominal cavity, allowing the surgeon to visualize the surgical site and perform the necessary dissections and resections.
+
+In terms of the robotic system, after the pneumoperitoneum is created with the Veress technique, a 5mm trocar is inserted in the left upper, lateral quadrant, followed by an exploratory laparoscopy with a 30° scope. The four 8mm robotic cannulas are then positioned along a straight line 4-10 cm above the umbilicus, as mentioned earlier. Additionally, a 12 mm assistant port is placed between the R1 and the scope, and a 5 mm between the scope and the R2.
+
+It's",1,0.6983916759490967,1.008290207386017,1.706681883335114
+Radical Antegrade Modular Pancreatosplenectomy,"What steps are required prior to removing the distal pancreas, the adrenal gland, and all the retroperitoneal fat in radical antegrade modular pancreatosplenectomy?","The adrenal vein is divided at its junction with the renal vein, then dissection continues posterior to the adrenal, behind Gerota's fascia, down to the kidney capsule. The adrenal gland, distal pancreas, and retroperitoneal fat are removed en bloc.","To remove the distal pancreas, the adrenal gland, and all the retroperitoneal fat in radical antegrade modular pancreatosplenectomy (RAMPS), the following steps are typically required:
+
+1. **Dissection of the retroperitoneum**: The dissection begins with the removal of the fat and fibrous tissue anterior to the aorta, the inferior vena cava, and the left renal vein.
+2. **Division of the adrenal vein**: The adrenal vein is divided at its junction with the renal vein.
+3. **Division of the left renal vein**: The left renal vein is divided at its inferior border, which marks the superior border of the diaphragm.
+4. **Exposure of the diaphragm**: The diaphragm is exposed, allowing access to the inferior vena cava and the aorta.
+5. **Removal of the inferior vena cava and aorta**: These structures are fully exposed, providing a clear view of the surrounding tissues.
+6. **Lymph node dissection**: An interaortocaval lymph nodes dissection is performed to remove any lymph nodes that may be involved.
+7. **Removal of the middle colic artery**: The middle colic artery is removed to ensure complete",1,0.8846559524536133,1.005181431770325,1.889837384223938
+Spleen-Preserving Distal Pancreatectomy,What are the indications for spleen-preserving distal pancreatectomy?,"Indications include benign or low-grade malignant lesions in the pancreatic body and tail, such as G1-G2 pNETs (<3-4 cm), mucinous cystadenomas without malignancy signs (<5 cm, absence of thickened, irregular, or calcified walls), non-invasive symptomatic IPMNs without high-risk features, symptomatic serous cystadenomas, and selected cases of chronic pancreatitis predominantly confined to the body and tail of the pancreas (refractory pseudocysts after failed drainage) or solid pseudopapillary tumors.","Spleen-preserving distal pancreatectomy (SpDP) is a surgical technique used to remove pancreatic tissue while preserving the spleen. The indications for SpDP include:
+
+1. Benign lesions, such as low-grade malignancies in the body or tail of the pancreas.
+2. Low-grade malignancies that are limited to the body or tail of the pancreas.
+
+This procedure aims to minimize damage to surrounding structures, including the spleen, while still achieving the desired outcome.",1,0.6404087543487549,0.7780119061470032,1.418420660495758
+Spleen-Preserving Distal Pancreatectomy,How is the pancreatic body and tail mobilized in spleen-preserving distal pancreatectomy?,"Two Prolene (TM) 2/0 sutures are applied to the distal section line of the pancreatic body to facilitate traction. A meticulous dissection is done to separate the pancreas from the splenic vessels, often adjusting the dissection angle due to arterial kinkings. Small branches can be divided in between sutures of Prolene (TM) 5/0 or 6/0.","In spleen-preserving distal pancreatectomy (SpDP), the pancreatic body and tail are mobilized using a lateral-midline dissection. Specifically:
+
+* A gentle medial retraction is applied to the tail of the pancreas.
+* Two ProleneTM 20 stay sutures are placed to separate the parenchyma from the splenic hilum.
+* The retropancreatic plane is opened until a safe resection margin is reached.
+* The pancreas is completely detached, allowing for more pancreatic parenchyma to be spared.
+
+This approach enables surgeons to preserve the spleen while performing the distal pancreatectomy.",1,0.653156042098999,0.7780119061470032,1.431167948246002
+Spleen-Preserving Distal Pancreatectomy,Why are Harmonic shears preferred for transecting a thick and soft pancreas during spleen-preserving distal pancreatectomy?,"Harmonic shears are used to avoid the 'crushing effect' of the stapler, which could damage the tissue in a thick and soft pancreas.","The question seems to be asking why Harmonic shears are preferred over other methods like staplers or Harmonic devices alone for transecting a thick and soft pancreas during spleen-preserving distal pancreatectomy.
+
+However, I must clarify that the information provided does not explicitly state why Harmonic shears are preferred over other options. 
+
+But, considering the context of the question, we can make an educated guess:
+
+In spleen-preserving distal pancreatectomy, the goal is to preserve the spleen while removing the tumor. One of the challenges is dealing with thick and soft tissues, such as the pancreas.
+
+Harmonic shears are likely preferred because they offer several advantages:
+
+* They provide a high level of precision and accuracy, allowing for more controlled and gentle transection of the tissue.
+* They can handle thick and soft tissues without causing excessive damage or tearing.
+* They can be used to dissect and separate different structures within the pancreas, which is essential in spleen-preserving surgery.
+* They have a low risk of thermal injury, which is particularly important when working with delicate tissues like the pancreas.
+
+It's worth noting that the question doesn't ask for a detailed explanation of the specific reasons behind using Harmonic shears,",1,1.256414413452148,0.7780119061470032,2.034426319599151
+Central Pancreatectomy,How is the retropancreatic tunnel completed during central pancreatectomy?,"The retropancreatic tunnel is completed using a careful blunt dissection technique between the posterior surface of the pancreas and the mesenteric-portal axis. With the grasper stable in the R3 retracting the stomach, a monopolar cautery hook in the R1 and a bipolar grasper in the R2, the retropancreatic dissection is performed.","During central pancreatectomy, the retropancreatic tunnel is typically completed using a combination of techniques:
+
+1. A vessel loop is used for traction and retraction.
+2. Monopolar cautery is used to dissect the retropancreatic space.
+
+These techniques allow for safe and controlled completion of the retropancreatic tunnel while minimizing the risk of injury to surrounding structures.",1,0.5741715431213379,1.008290207386017,1.582461750507355
+Central Pancreatectomy,"When is the pancreatic duct stented before starting the reconstructive phase of central pancreatectomy, and why?","The pancreatic duct is stented with a small cannula when it is less than 3-4 mm in size to ensure proper drainage and facilitate anastomosis, with the cannula being secured using a 4/0 absorbable monofilament suture.","The pancreatic duct is stented before starting the reconstructive phase of central pancreatectomy when it is less than 3-4 mm in size. This is done to prevent leakage of pancreatic juice into the abdominal cavity during the initial stages of the procedure, which can lead to complications such as infection, abscess formation, or even bowel perforation. By stenting the pancreatic duct, surgeons aim to minimize these risks and ensure a successful outcome.",1,0.6007544994354248,1.008290207386017,1.609044706821442
+Enucleation of Pancreatic Tumors,"What is the most common complication following pancreatic enucleation, and what factors influence its risk?","Postoperative pancreatic fistula (POPF), similar to standard pancreatic resections, is the most common complication, with higher risk in tumors located near the main pancreatic ducts, particularly in the ventral head parenchyma and uncinate process.","The most common complication following pancreatic enucleation is indeed Postoperative Pancreatic Fistula (POPF), which remains the main complication of this procedure. 
+
+The risk of POPF is influenced by several factors:
+
+1. **Tumor position**: The areas with higher risk of POPF are the ventral head parenchyma and the uncinate process.
+2. **Proximity to pancreatic ducts**: Tumors located near the pancreatic ducts increase the risk of POPF.
+3. **Enucleation technique**: The method used during enucleation may also contribute to the development of POPF.
+4. **Patient's overall health**: Patients with underlying medical conditions or those who have undergone previous surgeries may be at a higher risk of POPF.
+
+These factors highlight the importance of careful patient selection and surgical techniques when performing pancreatic enucleation.",1,0.609684944152832,0.7780119061470032,1.387696850299835
+Enucleation of Pancreatic Tumors,What are ideal tumor characteristics for considering enucleation in pNETs?,"Ideal pNETs for enucleation are smaller than 2-3 cm, have a Ki67 index <3% (G1), and are located more than 3 mm away from the main or accessory pancreatic duct.","For considering enucleation in pNETs, the ideal tumor characteristics would be:
+
+- Smaller than 2-3 cm in size
+- Low Ki67 expression (<3%)
+- Located greater than 3 mm away from the main or accessory pancreatic duct",1,0.8019795417785645,1.008290207386017,1.810269749164581
+"Lung Lobectomies: General Principles and the Total Port, Transfissure Approach (Fissure First)",What are the two primary approaches for general lung lobectomies?,"There are two main approaches for robotic lobectomies: Robotic VATS-like approach with immediate service, anterior, minithoracotomy; and full robotic (total port) approach.","The two primary approaches for general lung lobectomies mentioned in the editorial comment are:
+
+1. **Robotic VATS-like approach**: This involves using a robotic system with immediate access through a mini-access, which allows for precise dissection and minimal invasiveness.
+2. **Full robotic (total port) approach**: This approach involves closing the chest and using a full robotic system, which provides excellent visualization and allows for complete dissection without the need for a thoracotomy.",1,1.419739484786987,1.008290207386017,2.428029692173004
+"Lung Lobectomies: General Principles and the Total Port, Transfissure Approach (Fissure First)",Where are station 8 lymph nodes located in the context of general lung lobectomies?,Station 8 lymph nodes are located adjacent to the esophagus.,"In the context of general lung lobectomies, station 8 lymph nodes are typically located in the right upper lobe. They are situated between the right mainstem bronchus and the superior vena cava, and they include lymph nodes from the right upper lobe, including the right upper lobe bronchus, the right mainstem bronchus, and the adjacent structures such as the trachea and the carina.",1,1.525242328643799,1.008290207386017,2.533532536029816
+Lung Lower Lobectomies,What is the recommended port placement for right lower and middle lobectomies?,Incisions can be placed on a lower intercostal space for lower lobectomies.,"The recommended port placement for right lower and middle lobectomies remains the same as for right upper lobectomies, which are:
+
+- Patient positioning, OR setup, and port setting remain the same.
+- All incisions can be placed 1 intercostal space lower.
+- The utility incision might need to be placed at the 5th intercostal space instead of the 4th.
+- Port settings include:
+  - Robotic stapler: Inserted through the posterior port (incision R2) using a 12mm trocar.
+  - Thoracoscopic stapler: Inserted through the posterior port (incision R2).
+
+In summary, the recommended port placement for right lower and middle lobectomies is similar to that for right upper lobectomies.",1,1.023090600967407,0.7780119061470032,1.80110250711441
+Lung Lower Lobectomies,Through which port should the stapler be inserted in lower lobectomies?,"In lower lobectomies, the stapler is inserted through the utility incision.","In lower lobectomies, the stapler is typically inserted through the utility incision, rather than the posterior port (incision R2) used for upper and right middle lobectomies.",1,1.049232482910156,0.7780119061470032,1.82724438905716
+Paraesophageal Hernia Repair,What type of suture should be used for cruroplasty in paraesophageal hernia repair?,"For cruroplasty, you need nonabsorbable sutures of Prolene® 2.","In paraesophageal hernia repair, the preferred suture material for cruroplasty is Prolene 20 (also known as Prolene 30).",1,0.6180143356323242,0.7780119061470032,1.396026241779327
+Radical Right Colectomy with Complete Mesocolic Excision (CME),What are the three main aspects that play an important role in favor of robotics in radical right colectomy with complete mesocolic excision?,1. The stability of the exposure without the need for changing patient positioning. 2. The role of the third arm in improving the retraction and allowing a lateral to medial approach during the mobilization of the right colon mesentery. 3. The EndoWrist™ that allows better and safer dissection of the superior mesenteric vessel pedicles.,"The question seems to be asking about the specific advantages of robotics in performing a radical right colectomy with complete mesocolic excision (CME). Based on the information provided:
+
+1. **Stability of exposure**: Robotics provides a stable exposure without needing to change patient positioning.
+2. **Improved retraction and access**: The third robotic arm allows for a lateral-to-medial approach during the mobilization of the right colon mesentery.
+3. **Enhanced dissection of superior mesenteric vessels**: The EndoWrist instrument enables better and safer dissection of the superior mesenteric vessel pedicles.
+
+These three aspects contribute significantly to the advantages of using robotics in this type of surgery.",1,0.7781565189361572,0.7780119061470032,1.55616842508316
+Radical Right Colectomy with Complete Mesocolic Excision (CME),What are the suggested main robotic instruments for robotic radical right colectomy with complete mesocolic excision (CME)?,"30º scope, cautery hook/monopolar scissors, needle drivers (round tip or macro), robotic linear staplers (with different loads), multiple Hem-o-Lok clips, medium/large clip-applier, bipolar forceps, Cadière forceps.","Based on the provided information, the suggested main robotic instruments for robotic radical right colectomy with complete mesocolic excision (CME) include:
+
+1. **EndoWrist**: Allows better and safer dissection of the superior mesenteric vessel pedicles.
+2. **Robotic linear staplers** (with different loads): Enables precise and efficient stapling of tissue.
+3. **Multiple HemolokTM clips**: Assists in hemostasis and tissue closure.
+4. **Bipolar forceps**: Provides precision and control during dissection and suturing.
+5. **Cadière forceps**: Useful for grasping and manipulating tissues.
+6. **Needle drivers** (round tip or macro): Essential for suturing and tissue manipulation.
+7. **Vessel sealer**: Helps to prevent bleeding and promote hemostasis.
+8. **Scissors**: Used for cutting and dissecting tissue.
+9. **Graspers**: Helpful for grasping and manipulating tissues.
+10. **Staplers** (with different loads): Enabling precise and efficient stapling of tissue.
+11. **Suction irrigation**: Assists in maintaining a clean and sterile environment.
+12. **Supplemental materials**: Such as gauze, s",1,0.8387892246246338,1.005181431770325,1.843970656394958
+Radical Right Colectomy with Complete Mesocolic Excision (CME),What makes possible to have an open-like technique in radical right colectomy with CME?,"Using the robotic approach, the R3 can dynamically lift the cecum/ascending colon, allowing an optimal vision of the surgical field. This makes possible an 'open-like' technique: the dissection is usually started with the mobilization of the mesentery. The detachment of the mesentery of the right colon from the retroperitoneum facilitates, even in thick/obese patients, the identification of the vascular pedicles and of the main superior mesenteric trunks. The dissection starts at the cecal base, moving cranially up to the right flexure, while the R3 is counter retracting the colon medially.","The key factors making it possible to achieve an ""open-like"" technique in radical right colectomy with Complete Mesocolic Excision (CME) are:
+
+1. **Mobilization of the mesentery**: Detachment of the mesentery from the retroperitoneum allows for better visualization of the vascular pedicles and main superior mesenteric trunks.
+2. **Countertraction of the R3**: The robotic system's countertraction of the colon medially helps to maintain a stable and open surgical field.
+3. **Starting point at the cecal base**: The dissection begins at the cecal base, which provides a clear and accessible area for the surgeon to work in.
+4. **Moving cranially up to the right flexure**: The dissection progresses upwards towards the right flexure, allowing the surgeon to visualize the vascular structures more clearly.
+
+These factors combined enable the surgeon to achieve an open-like technique, where the dissection is started with the mobilization of the mesentery, facilitating a safer and more effective surgical outcome.",1,2.330504894256592,0.7780119061470032,3.108516800403595
+Left Colectomy,Where is the most favorable site to begin lateral-to-medial dissection of the left colonic flexure in left colectomy?,The most favorable point to start the lateral-to-medial dissection is 5–6 cm below the left colonic flexure. This area is where the reflection of the lateral peritoneum on the Gerota’s capsule is more evident.,The most favorable site to begin lateral-to-medial dissection of the left colonic flexure in left colectomy is 5-6 cm below the left colonic flexure.,1,1.252413749694824,1.005181431770325,2.257595181465149
+Total Mesorectal Excision of Rectal Cancer,What is the port placement strategy for total mesorectal excision using the da Vinci Xi system?,"Port setup is simplified by placing all trocars on a straight line from the left subcostal margin to the right lower quadrant, at an even distance of 6–8 cm from each other. An additional 12-mm laparoscopic port is placed in the right upper abdomen, similar to the previous version.","According to the information provided, the port placement strategy for Total Mesorectal Excision (TME) using the Da Vinci Xi system involves:
+
+1. Placing all trocars along a straight line from the left subcostal margin to the right lower quadrant, at an even distance of 6-8 cm between each other.
+2. Adding an extra 12mm laparoscopic port in the right upper abdomen, similar to the previous version.
+
+This setup allows for docking from the left side of the patient, while also providing flexibility to modify it according to the local space availability in each operating room.",1,1.072617292404175,0.7780119061470032,1.850629198551178
+Total Mesorectal Excision of Rectal Cancer,"What technique, developed by Kyungpook National University, is effective for deep posterior rectal dissection in total mesorectal excision, and what are its key features?","A very useful technique developed by Kyungpook National University for deep posterior dissection of the rectum is to use a tip-up fenestrated grasper in R3 to lift up the mesorectum and to provide a clear surgical field between the rectum and sacrum. This maneuver enables the surgeon to use both hands to facilitate fine dissection around the last part of the rectum, even to be able to enter into the intersphincteric space.","The technique mentioned in the query is ""superficialization"" developed by Kyungpook National University. 
+
+This technique involves creating a clear margin around the tumor by dissecting superficially, which means cutting just beneath the surface of the tissue. This allows for better visualization of the surrounding structures and facilitates the identification of the tumor's boundaries.
+
+Key features of this technique include:
+
+1. Creating a clear margin around the tumor.
+2. Dissecting superficially to avoid deeper tissue involvement.
+3. Using sequential stay sutures (such as ProleneTM 20) to secure the dissection line.
+4. Employing the ""gravity"" principle to keep the section line well-exposed during the dissection process.
+
+By using these techniques, surgeons can effectively complete deep posterior rectal dissections in total mesorectal excisions, ensuring accurate removal of the tumor and minimizing the risk of complications.",1,4.137021541595459,1.005181431770325,5.142202973365784
+Inguinal Hernia Repair,What nerves are relevant to the the inguinal region in an inguinal hernia surgery?,"The relevant nerves in the inguinal region are the iliohypogastric, ilioinguinal, genitofemoral, lateral femoral cutaneous, and femoral nerves.","In an inguinal hernia surgery, the relevant nerves in the inguinal region are:
+
+- Lateral femoral cutaneous nerve
+- Genitofemoral nerve
+- Anterior branches of the femoral nerve
+
+These nerves are particularly vulnerable due to their location within the inguinal canal, making them susceptible to injury during surgical procedures such as hernia repair.",1,0.6533269882202148,1.008290207386017,1.661617195606232
+Ivor Lewis Esophagectomy,What are the key instruments required for performing a robotic Ivor-Lewis esophagectomy?,"The suggested main robotic instruments/tools include: 30 or 0 degrees scope, tip-up fenestrated grasper/Cadiere forceps, Maryland bipolar forceps, monopolar curved scissors, needle drivers, vessel sealer, SureForm (TM) Robotic Stapler (green, white, and blue cartridges), bipolar forceps, and clip applier.","The key instruments required for performing a robotic Ivor-Lewis esophagectomy include:
+
+1. A 30°/0° scope with a tip-up fenestrated grasper/Cadière forceps.
+2. Maryland bipolar forceps.
+3. Monopolar curved scissors/permanent cautery.
+4. Monopolar hook.
+5. Needle drivers (round tip or macro).
+6. Vessel sealer (SureFormTM).
+7. Robotic stapler (green cartridge for gastric conduit creation, white cartridge for division of azygos vein, and blue cartridge for esophagogastric anastomosis).
+
+Additionally, other specialized tools such as clip applicators may also be used during the procedure.",1,0.9772136211395264,0.7780119061470032,1.75522552728653
+Ivor Lewis Esophagectomy,What are the indications and contraindications for using the robotic approach in Ivor-Lewis esophagectomy?,"The robotic Ivor-Lewis is commonly used for patients with resectable malignancies of the distal esophagus, specifically for Siewert tumors type I and II. A history of gastric resection or previous open chest surgery is generally considered a relative contraindication to the minimally invasive approach.","The indications for using the robotic approach in Ivor-Lewis esophagectomy include:
+
+- Resectable malignancies of the distal esophagus (Siewert tumors type I and II)
+- Patients who have undergone previous surgical procedures such as gastric resections or open chest surgeries that may compromise the ability to tolerate pneumoperitoneum.
+
+Contraindications for the robotic approach in Ivor-Lewis esophagectomy include:
+
+- Inability to tolerate pneumoperitoneum due to any reason.
+- History of gastric resection or previous open chest surgery.",1,0.7899527549743652,0.7780119061470032,1.567964661121368

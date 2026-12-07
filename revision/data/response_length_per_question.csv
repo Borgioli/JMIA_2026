@@ -1,0 +1,306 @@
+Question,Ground Truth (Experts),RASRAG | Mistral-7B-Instruct-v0.3,RASRAG | Gemini-2.5-Pro,RASRAG | GPT-5,RASRAG | MedGemma,RASRAG | OpenBio,Proprietary LLMs (raw) | GPT-4o,Proprietary LLMs (raw) | GPT-5,Proprietary LLMs (raw) | Gemini-2.5-Pro,Fine-tuned LLMs (raw) | MedGemma,Fine-tuned LLMs (raw) | OpenBio,Other RAGs | Linq-Embed-Mistral,Other RAGs | MedGraph + GPT-5,Other RAGs | PaperQA + o4-mini
+What is one of the reasons for dysphagia after a Nissen fundoplication?,11,14,23,4,15,14,15,12,56,22,16,3.0,11,62
+What is a good practice if the hiatus is found to be narrow during a Nissen fundoplication?,23,44,35,30,38,24,20,19,63,18,28,32.0,1,92
+What is the recommended length of the Nissen fundoplication?,28,30,22,6,30,11,19,7,55,15,10,7.0,16,144
+What is the medical definition of achalasia?,27,27,88,28,27,29,23,10,51,28,27,27.0,27,66
+How is the preoperative evaluation of achalasia performed?,18,39,23,28,33,37,16,14,69,37,71,21.0,18,150
+Is it required to perform a posterior esophageal dissection during an anterior partial fundoplication?,22,67,135,26,53,16,21,8,73,13,40,16.0,13,73
+Where does the myotomy start in a Heller myotomy?,16,19,20,16,15,19,19,7,54,8,19,10.0,16,32
+What is the typical length and anatomical extent of the myotomy performed during a Heller myotomy?,22,31,42,25,23,24,21,12,55,21,31,30.0,16,94
+What tool is preferred when performing a myotomy in a Heller myotomy?,25,14,33,8,28,16,18,10,67,13,15,16.0,6,63
+"What type of fundoplication is commonly performed with a Heller myotomy, and why?",26,88,82,35,49,66,20,13,58,43,37,10.0,26,151
+What is the reason for doing a Dor fundoplication during a Heller myotomy?,51,83,60,27,51,43,18,9,57,22,16,17.0,51,10
+What is the indication for a robotic total gastrectomy with limited lymph node dissection (D1)?,24,26,29,16,38,23,18,13,67,26,25,15.0,24,51
+What is the patient position for a robotic total gastrectomy?,28,41,29,12,46,19,18,6,53,20,19,15.0,28,67
+How is omentectomy performed during a robotic total gastrectomy?,94,79,74,89,81,76,18,17,66,43,47,54.0,94,206
+How do you expose the splenic hilar area during a robotic total gastrectomy?,51,73,74,78,78,74,19,14,51,43,168,20.0,51,309
+What surgical steps follow the right-sided omentectomy in a total gastrectomy?,20,134,93,77,138,26,16,4,45,15,119,25.0,20,174
+How is duodenal transection performed during the suprapyloric dissection in a robotic total gastrectomy?,23,91,96,76,88,74,17,18,48,38,51,30.0,23,3
+How is the distal esophagus transected during a robotic total gastrectomy?,17,76,87,84,53,15,16,16,67,15,15,16.0,17,3
+What is the reconstruction technique performed after a robotic total gastrectomy?,14,97,58,23,14,17,12,46,61,74,14,7.0,14,3
+What is the optimal placement of the camera port during sleeve gastrectomy to ensure clear visualization of the short gastric vessels?,20,46,51,36,36,32,25,19,67,55,23,26.0,20,165
+How is the Nathanson liver retractor placed at the start of a sleeve gastrectomy?,29,127,43,44,160,130,17,9,67,30,48,40.0,29,201
+Where is the starting point of the staple line during gastrocolic ligament division in a sleeve gastrectomy?,10,29,18,20,10,21,16,15,48,21,18,22.0,14,95
+How can surgeons maintain the correct dissection plane during sleeve gastrectomy to prevent bleeding and splenic injury?,33,155,92,98,147,64,18,20,72,33,47,33.0,33,175
+Which stapling device is recommended for transecting the thick tissue of the antrum during sleeve gastrectomy?,20,29,37,12,19,31,15,17,77,18,19,4.0,14,64
+What is it advised to do before firing the staplers in a sleeve gastrectomy?,37,47,48,35,29,41,16,13,62,19,29,30.0,37,111
+"What is the role of the assistant during laparoscopic stapling in sleeve gastrectomy, and how should the stapler be positioned?",46,94,92,89,63,117,15,18,60,102,47,57.0,46,149
+What is the role of the console surgeon during laparoscopic stapling in a sleeve gastrectomy?,25,53,54,72,43,42,16,13,53,23,36,22.0,14,191
+What should the console surgeon do if there is bleeding along the staple line during sleeve gastrectomy?,20,25,21,18,18,21,19,13,51,74,25,11.0,20,109
+What is necessary to be done to accommodate the size of the robotic stapler during sleeve gastrectomy?,20,23,20,14,21,23,21,13,52,42,20,25.0,4,92
+What are the two mechanisms of action of the Roux-en-Y gastric bypass?,17,43,29,13,25,21,17,8,54,37,14,51.0,17,51
+Why is the robotic platform useful in superobese patients in Roux-en-Y gastric bypass?,7,83,17,26,23,21,17,15,57,22,117,46.0,12,155
+What are the indications for a Roux-en-Y gastric bypass?,37,65,63,47,36,37,15,18,68,30,135,45.0,37,73
+What are the relative contraindications for a Roux-en-Y gastric bypass?,10,37,52,38,17,23,14,15,69,81,30,45.0,10,112
+"After induction of general anesthesia, how is the patient positioned for a Roux-en-Y gastric bypass procedure ?",17,21,29,15,21,21,16,11,59,14,12,18.0,17,116
+What is the typical volume of the gastric pouch created using reinforced staples during a Roux-en-Y gastric bypass?,9,21,14,6,18,18,16,5,69,20,20,19.0,11,30
+What bougie is used to calibrate the gastric pouch in a Roux-en-Y gastric bypass?,23,16,16,4,11,17,13,7,49,17,18,11.0,23,48
+What is the recommended gastric pouch length during Roux-en-Y gastric bypass to minimize the risk of marginal ulcers?,14,22,30,11,14,22,18,14,64,23,19,15.0,9,61
+Why is ICG used in a Roux-en-Y gastric bypass?,15,37,53,54,11,15,12,7,59,36,40,14.0,15,142
+What is the typical length of the alimentary limb in a standard RYGB (Roux-en-Y gastric bypass)?,7,13,34,3,13,18,16,6,53,15,17,15.0,8,118
+What is the typical length of the biliopancreatic limb in a standard RYGB (Roux-en-Y gastric bypass)?,7,13,18,3,12,18,12,5,47,14,17,15.0,8,33
+How is the jejuno-jejunostomy created in a Roux-en-Y gastric bypass?,23,31,19,59,22,13,15,13,51,33,34,33.0,23,170
+How is the gastrojejunal anastomosis performed in a Roux-en-Y gastric bypass?,78,31,115,158,18,98,17,12,65,44,78,46.0,78,141
+What is the key to avoiding anastomotic complications in a Roux-en-Y gastric bypass?,15,74,100,26,20,64,13,12,63,21,15,14.0,15,118
+How is the mesenteric gap closed in a Roux-en-Y gastric bypass?,15,20,32,24,35,40,14,10,52,18,18,10.0,15,102
+Why should the mesenteric gaps be closed in a Roux-en-Y gastric bypass?,19,54,108,59,24,27,15,6,51,22,46,22.0,19,105
+Why is intraoperative esophagogastroscopy performed during Roux-en-Y gastric bypass?,13,30,107,63,26,75,14,13,52,32,51,16.0,13,102
+What are some indications for small bowel resection?,15,19,26,18,20,19,13,9,63,99,19,30.0,15,82
+What are the relative contraindications for the robotic approach in small bowel resections?,23,32,40,18,20,32,13,13,53,59,23,20.0,23,48
+How should adhesiolysis be performed to prevent small bowel injury?,21,50,33,30,21,23,15,28,53,28,27,42.0,21,145
+How is the area of resection established in small bowel resections?,31,43,43,34,16,29,14,30,61,32,58,31.0,31,174
+How can you restore intestinal continuity after a small bowel resection?,31,75,145,115,89,74,12,32,62,13,46,40.0,31,187
+What should be done if a mesenteric hematoma occurs during mesenteric gap closure in a small bowel resection?,50,94,94,48,86,81,16,36,55,114,46,50.0,50,3
+Which kidney is routinely preferred for donor nephrectomy?,9,9,21,3,9,13,15,19,51,9,60,16.0,9,63
+Which kidney should be removed during donor nephrectomy if a vascular anomaly is present?,6,75,57,22,15,17,15,24,55,12,83,25.0,6,118
+How is the patient and the surgical bed positioned for left donor nephrectomy?,27,42,39,21,26,45,17,25,58,44,36,52.0,27,61
+How are the trocars positioned during a left donor nephrectomy?,94,138,120,83,156,96,23,30,57,34,84,23.0,94,139
+"Describe how the ureter receives its blood supply, in the nephrectomy",28,51,39,60,31,31,19,28,69,16,73,18.0,28,10
+What are the potential complications of lumbar vein injury during donor nephrectomy?,19,42,52,33,43,47,17,21,65,19,18,29.0,19,120
+What anatomical landmarks can we use to identify the right renal artery?,22,32,52,32,18,21,19,30,63,43,118,17.0,22,179
+Mention three absolute contraindications in kidney transplantation?,33,26,20,13,25,17,10,21,45,47,18,22.0,33,92
+What is the golden triangle in kidney transplantation?,13,78,22,16,15,19,16,29,63,35,31,15.0,13,74
+Which ligament is incised in females to expose the proximal portion of the external iliac artery during kidney transplant?,20,23,25,8,23,23,14,20,48,22,20,6.0,20,97
+During the OR setup for kidney transplant how is patient positioned?,35,43,47,23,32,46,17,19,51,22,27,12.0,35,135
+What is the maneuver to easily identify the bladder during kidney transplant?,16,28,36,21,50,29,15,19,59,37,14,29.0,1,126
+What are the main surgical challenges of kidney transplantation in obese patients?,25,57,74,50,49,55,14,24,56,27,54,47.0,25,107
+What are the recommended instruments for kidney transplantation?,34,111,112,111,116,65,10,19,52,106,39,43.0,1,216
+How is the external iliac artery dissected and mobilized up to the inguinal ligament during kidney transplant?,42,111,81,77,58,78,17,27,64,52,33,57.0,42,172
+What methods are used intraoperatively to assess perfusion of the kidney graft?,23,61,57,32,39,72,12,21,74,22,181,5.0,23,164
+What proportion of pancreas transplants are performed as pancreas transplant alone (PTA)?,6,10,12,12,7,15,12,13,48,12,12,12.0,6,32
+What is the only exclusion criterion to perform a robotic pancreas transplantation?,16,23,24,7,18,21,14,17,40,15,18,7.0,16,56
+What type of pancreas transplant is commonly performed with a kidney transplant?,4,19,23,4,4,11,10,16,46,13,20,4.0,4,38
+For which patients is pancreas transplant alone (PTA) typically indicated?,10,21,26,13,20,19,15,23,50,39,19,17.0,10,132
+What is the impact of the growing incidence of obesity in potential recipients for pancreas transplantation?,11,76,36,18,28,66,12,21,53,40,148,24.0,11,135
+What is the main rationale for pancreas transplantation?,11,29,42,24,27,30,11,17,47,33,18,35.0,13,107
+Which donor artery is anastomosed to the proximal splenic artery stump during the backbench preparation of the pancreas transplantation?,5,21,18,5,12,20,13,19,67,21,20,12.0,5,36
+What is the purpose of marking inflow and outflow vessels with a marking pen during the backbench preparation of the pancreas transplantation?,6,57,58,25,45,43,11,20,58,8,48,11.0,6,149
+How should the patient be positioned during pancreas transplantation?,18,83,60,28,37,44,13,17,52,23,27,17.0,18,147
+What are the specific advantages of positioning the pancreas graft in the left iliac fossa during pancreas transplantation?,33,76,53,75,43,155,16,26,61,44,97,30.0,33,156
+What is the first step of the operation after pancreas transplant setup?,5,79,28,4,16,26,15,17,53,17,17,7.0,5,155
+What is done after the graft is revascularized during exocrine drainage in pancreas transplantation?,8,80,24,49,76,30,13,16,50,14,31,19.0,1,144
+What suture materials are used for venous and arterial anastomoses in pancreas transplantation?,10,90,49,23,18,18,11,19,43,19,52,5.0,10,122
+"Who performed the first robotic right lobe donor hepatectomy, and when?",13,15,13,5,13,15,12,14,33,15,15,12.0,13,41
+What is the patient position during robotic donor hepatectomy?,22,38,34,17,28,24,15,19,62,14,13,6.0,22,162
+What is the advantage of the robotic approach compared to laparoscopy in living donor hepatectomy?,20,67,42,35,36,37,11,22,75,22,24,44.0,20,129
+"What incision is preferred for graft extraction in living donor hepatectomy, and what alternative is used in large abdomens?",17,30,25,14,53,2,15,19,54,22,29,20.0,17,49
+What helps to minimize parenchymal injury during traction in living donor hepatectomy?,14,50,20,10,51,20,13,15,65,33,40,23.0,34,126
+Which ligaments are transected at the start of liver mobilization in living donor hepatectomy?,6,20,29,9,18,18,13,15,55,26,24,5.0,6,52
+How is the bile duct anatomy identified before transecting the right hilar plate in living donor hepatectomy?,13,114,71,34,55,23,14,19,65,59,51,16.0,13,152
+What is a major precaution when dissecting the right portal vein during a living donor hepatectomy?,12,49,40,26,31,22,14,22,63,22,23,34.0,12,129
+Which vessels are clamped to help visualize Cantlie’s line in living donor hepatectomy?,13,20,19,9,20,19,12,15,46,16,16,37.0,13,97
+What solution is used for graft perfusion on the back table during a living donor hepatectomy?,5,26,29,4,24,21,12,17,45,23,18,5.0,5,62
+What is the average time frame for liver parenchyma transection in living donor hepatectomy?,5,21,18,3,15,15,13,17,43,16,16,2.0,5,25
+What adjustment helps expose the transection line during liver parenchyma transection in living donor hepatectomy?,15,22,27,7,41,23,12,15,61,26,23,24.0,1,30
+How is the donor bile duct stump closed during living donor hepatectomy?,7,15,18,22,13,15,13,16,50,40,18,16.0,1,48
+Why are the falciform ligaments reconstructed during living donor hepatectomy?,12,34,37,20,32,32,14,16,54,26,42,27.0,12,77
+What should be done if a dominant short hepatic vein drains segments 5 and 6 during a living donor hepatectomy?,8,78,35,23,29,29,11,20,56,47,44,22.0,21,118
+What is the role of the Foley catheter in the hanging maneuver during a living donor hepatectomy??,19,84,45,62,98,44,13,19,68,20,50,18.0,19,119
+In what fashion is the gallbladder dissected during living donor hepatectomy?,22,42,16,2,20,11,13,15,43,31,12,18.0,22,23
+What part of the liver is transected to complete parenchymal transection in living donor hepatectomy?,8,40,19,11,9,13,14,9,53,14,14,6.0,1,119
+What is the purpose of injecting ICG after clamping the right hepatic artery and right portal vein in living donor hepatectomy?,12,45,125,24,45,35,12,19,70,51,47,6.0,12,88
+What is the technique that uses Harmonic shears and is similar to CUSA™ during living donor hepatectomy?,14,66,34,8,39,22,15,15,64,18,18,4.0,14,141
+"Why is a second assistant port beneficial, particularly when bleeding is encountered during living donor hepatectomy?",17,60,51,63,27,80,12,16,74,100,46,27.0,17,193
+What are the indications for modified radical neck dissection (mRND) in gasless transaxillary thyroidectomy?,23,85,51,27,40,43,16,16,77,144,38,28.0,23,3
+What are the initial contraindications for performing gasless transaxillary thyroidectomy?,23,66,76,73,33,61,14,13,73,92,28,45.0,23,115
+"What technique and robotic instrument are used to manage superficial cancer invasion of the RLN, trachea, or neck vessels in gasless transaxillary thyroidectomy?",14,60,25,6,70,27,11,18,51,27,42,42.0,14,3
+Why is the arm homolateral to the lesion raised during patient positioning in gasless transaxillary thyroidectomy?,46,63,51,35,18,42,14,17,47,28,47,21.0,46,114
+"How is patient positioning modified in gasless transaxillary thyroidectomy when shoulder elevation is limited, such as in obese patients?",55,81,74,38,67,73,13,22,53,38,60,59.0,1,141
+Which anatomical lines are drawn to define the dissection field in gasless transaxillary thyroidectomy?,76,78,75,64,77,75,10,15,42,21,65,21.0,76,91
+How is the working space created during the initial phase of gasless transaxillary thyroidectomy?,64,101,115,86,32,40,12,19,61,38,42,24.0,64,94
+What are the dissection steps after exposing the posterior neck in gasless transaxillary thyroidectomy?,79,156,89,142,81,61,19,60,64,117,76,50.0,1,157
+How is the patient cart positioned when using the da Vinci Xi system for gasless transaxillary thyroidectomy?,43,117,66,56,55,23,17,57,61,23,23,55.0,1,3
+What increases the risk of superior laryngeal nerve injury during upper pole dissection in gasless transaxillary thyroidectomy?,31,27,75,25,23,27,13,52,61,43,26,44.0,31,181
+Which endoscope is recommended for transoral thyroidectomy?,10,13,27,11,9,10,8,33,44,9,12,17.0,10,34
+What are the inclusion criteria for transoral thyroidectomy?,53,84,82,52,127,60,15,44,59,90,93,46.0,53,124
+How is the patient positioned and prepared for intraoperative nerve monitoring in transoral thyroidectomy?,22,127,84,154,58,38,15,37,70,33,70,60.0,1,103
+What solution is used for irrigating the oral cavity in transoral thyroidectomy?,13,50,17,2,16,18,7,37,38,3,12,13.0,1,42
+What trocar size and insufflation pressure are used after creating an adequate flap in transoral thyroidectomy?,24,31,25,18,22,25,10,40,59,14,23,7.0,24,53
+What are the six surgical steps of the transoral thyroidectomy?,72,119,148,114,57,49,12,50,64,68,34,38.0,1,251
+What are the potential intraoperative causes of recurrent laryngeal nerve (RLN) injury in transoral thyroidectomy?,31,27,33,36,14,28,10,45,61,103,125,54.0,31,80
+What are the steps to preserve the recurrent laryngeal nerve (RLN) in transoral robotic thyroidectomy (TORT)?,65,132,165,127,165,145,17,43,72,75,183,50.0,65,258
+What robotic instruments are commonly used in nipple-sparing mastectomy?,41,44,52,32,40,72,8,28,51,50,29,24.0,41,181
+What laparoscopic instruments are mainly used in nipple-sparing mastectomy?,26,15,16,8,15,14,5,29,53,15,29,25.0,1,142
+Which arteries supply the lateral hemi-circumference of the nipple–areola complex?,34,25,28,14,33,19,5,26,42,19,17,,34,97
+Is nipple-sparing mastectomy using robotic devices approved by the FDA?,23,43,48,23,31,16,10,30,49,8,12,11.0,1,72
+How does positioning the patient's arms in towel slings before a bilateral mastectomy benefit the procedure?,33,49,53,43,32,34,12,35,59,64,38,32.0,33,139
+What precaution is needed to avoid nerve injury when repositioning a patient on the operating table edges during nipple-sparing mastectomy?,29,98,23,24,97,1,12,34,57,11,28,14.0,29,140
+Which arteries supply the lateral hemi-circumference of the nipple–areola complex?,44,25,28,14,33,19,5,24,42,19,18,,1,66
+"What is the recommended CO₂ insufflation pressure after assembling the surgical access port in nipple-sparing mastectomy, and what pitfalls might arise from using higher pressures?",36,57,28,50,40,45,11,27,59,74,38,53.0,36,135
+What are the primary implant placement options for different reconstructions in Nipple-Sparing Mastectomy?,34,18,220,61,42,34,12,27,51,117,169,60.0,34,133
+Why is the left-sided approach considered more rational for thymectomy?,34,102,135,65,72,53,13,44,47,36,59,57.0,34,152
+Where are trocars typically placed for a left-sided thymectomy approach?,15,58,29,12,20,20,18,46,59,16,44,31.0,15,52
+Why is the submammary fold preferred for trocar placement in thymectomy?,12,50,22,37,15,17,12,38,53,40,27,28.0,12,137
+What technique aids initial trocar insertion in thymectomy for patients with high BMI or during reoperation?,22,80,61,25,40,22,15,32,51,23,21,3.0,1,73
+What techniques may assist in dissecting or extracting a large thymoma?,21,40,29,20,95,78,10,30,64,131,169,23.0,1,228
+Why should the contralateral right pleural cavity remain intact during CO2 insufflation in thymectomy?,28,18,47,71,49,75,12,27,42,24,32,14.0,54,3
+What is the safe CO2 insufflation pressure range for thymectomy in most patients?,44,36,17,3,26,31,9,20,65,16,15,2.0,44,3
+Which patients need extra caution during CO2 insufflation in thymectomy due to hemodynamic risks?,28,27,28,29,19,23,10,25,76,33,16,11.0,28,110
+What instruments are necessary for a robotic Radical Esophagectomy with Extended Mediastinal Lymphadenectomy?,47,116,111,100,111,77,12,34,67,87,51,37.0,47,193
+Why is lymph node dissection along the recurrent laryngeal nerves critical in Radical Esophagectomy?,17,64,59,60,107,98,14,39,52,25,65,35.0,1,186
+How can mediastinal lymph node dissection be performed safely during Radical Esophagectomy ?,16,51,102,94,54,99,16,30,69,86,110,58.0,16,163
+What are the indications for performing radical esophagectomy (RE)?,19,25,34,136,18,48,13,27,48,88,163,46.0,19,3
+What conditions should be excluded from the indications for radical esophagectomy (RE) in patients with esophageal cancer?,16,29,29,17,10,29,11,23,53,104,163,31.0,16,3
+What tools are used to mobilize the medial aspect of the lymphatic chain in radical esophagectomy?,15,39,46,21,20,23,9,28,61,24,45,3.0,1,214
+How is trocar placement planned using anatomical landmarks in Radical Esophagectomy?,34,115,117,100,50,56,14,28,64,78,52,21.0,32,255
+What is the minimum distance required between each trocar in the Radical Esophagectomy procedure?,12,17,16,7,17,17,14,23,53,13,15,2.0,1,56
+What is done after completing the thoracic stage of the Radical Esophagectomy procedure?,15,48,28,36,21,26,14,26,53,28,60,54.0,15,154
+"In the Radical Esophagectomy,how many robotic and assistant ports are placed in the upper abdomen, and where?",24,68,82,52,40,71,17,31,60,37,115,13.0,24,107
+What type and size of stapler are used for the end-to-side anastomosis in radical esophagectomy?,17,49,47,10,44,54,10,22,44,16,30,3.0,17,35
+What are the indications for splenectomy?,102,109,104,70,72,93,6,36,56,117,145,56.0,102,10
+What are the relative contraindications for performing splenectomy?,56,23,34,14,22,21,8,32,58,129,18,10.0,56,128
+How is pneumoperitoneum achieved in case of splenomegaly during Splenectomy?,21,120,19,15,35,15,15,33,67,44,38,14.0,21,71
+"What potential complication can occur during colonic flexure mobilization in splenectomy, and why is careful retraction required?",39,51,33,44,28,44,12,34,51,44,51,49.0,39,119
+What is the proper technique for controlling the splenic artery during splenectomy?,57,94,125,101,60,76,15,33,67,50,37,45.0,57,170
+What anatomical challenges should be considered during the splenic artery control?,21,66,91,48,17,61,16,31,55,151,193,26.0,21,172
+What is a complication that can occur during the taking down of the phrenogastric and phrenosplenic ligaments with partial mobilization of the spleen (step 5)?,8,62,36,16,46,44,10,34,41,5,24,51.0,8,3
+How is the splenic hilum prepared for transection in splenectomy?,74,65,73,77,52,54,15,30,52,31,22,38.0,74,151
+How do you control the splenic artery during splenectomy if initial control is too distal or too proximal?,87,90,85,41,187,47,13,39,62,20,53,50.0,87,122
+What are the main causes of recurrent disease or splenosis after splenectomy?,71,56,96,43,40,27,8,33,65,71,173,27.0,71,91
+How are the robotic cannulas and the endoscope placed for pancreaticoduodenectomy?,88,151,91,290,53,56,15,40,67,32,94,54.0,88,118
+What needs to be considered when planning pylorus-preserving pancreaticoduodenectomy (PPPD) during division of the gastrocolic ligament?,27,73,38,19,35,22,17,30,66,100,41,53.0,22,116
+What is the Kocher maneuver in pancreaticoduodenectomy and why is it significant?,128,66,183,77,55,56,18,38,78,60,44,59.0,128,172
+What are the main objectives of the hepatic hilum dissection and station 12 lymphadenectomy during a pancreaticoduodenectomy?,55,37,66,29,73,39,19,34,59,107,54,39.0,55,104
+What are the common anatomical origins of the right gastric artery in pancreaticoduodenectomy?,43,16,68,52,8,16,18,30,34,11,36,9.0,43,99
+Why is cholecystectomy a necessary step during the Whipple procedure?,62,44,71,36,22,23,12,23,73,47,56,22.0,1,109
+What are the key steps and challenges in dissecting the uncinate process during the Whipple procedure?,381,171,221,241,81,71,18,32,75,134,176,50.0,381,216
+When is an end-to-side pancreaticojejunostomy preferred during the Whipple procedure?,45,63,40,40,51,23,14,22,62,21,27,23.0,45,163
+What complications can arise from including the pancreatic duct in the posterior suture during pancreaticojejunostomy?,93,49,195,9,42,20,11,26,51,21,55,7.0,93,87
+What steps are taken after the construction of the posterior anchoring suture in pancreaticoduodenectomy?,99,149,47,145,163,107,12,29,59,22,37,41.0,1,207
+How is the transgastric pancreaticogastrostomy performed during pancreaticoduodenectomy?,160,95,90,106,73,81,15,36,51,44,55,25.0,160,211
+Where is the hepaticojejunostomy anastomosis located in pancreaticoduodenectomy?,23,49,24,30,11,18,10,40,39,15,14,8.0,23,53
+What is the Radical Antegrade Modular Pancreatosplenectomy procedure for pancreatic cancer?,52,125,136,95,124,81,14,39,63,44,58,41.0,52,210
+Why is the Radical Antegrade Modular Pancreatosplenectomy considered modular?,34,68,89,39,56,52,17,35,62,32,78,47.0,34,128
+What is the purpose of dissecting the retrogastric adhesions with the pancreas while moving toward the posterior wall of the gastric antrum in radical antegrade modular pancreatosplenectomy?,32,64,54,35,55,51,12,47,52,39,62,25.0,32,134
+What needs to be done with the short gastric vessels when left-sided portal hypertension is present during radical antegrade modular pancreatosplenectomy?,49,51,56,27,75,36,12,34,55,20,20,26.0,49,60
+In what ways is the pancreas transected during division of the pancreas in RAMPS?,66,106,40,36,49,80,13,35,59,25,130,13.0,66,191
+What surgical steps are taken if the portal vein is invaded by the tumor in Radical Antegrade Modular Pancreatosplenectomy?,20,92,27,85,83,41,11,32,58,129,161,23.0,1,100
+How is the lymphadenectomy around the SMA performed in RAMPS?,44,70,60,53,52,29,16,37,69,48,41,58.0,1,191
+"What steps are required prior to removing the distal pancreas, the adrenal gland, and all the retroperitoneal fat in radical antegrade modular pancreatosplenectomy?",39,118,135,98,51,165,15,38,69,128,77,52.0,39,231
+What steps are required if the tumor infiltrates the middle colic artery and transverse mesocolon in Radical Antegrade Modular Pancreatosplenectomy?,33,149,18,36,18,25,17,36,68,138,172,6.0,33,58
+What are the borders for retroperitoneal dissection in RAMPS when the tumor infiltrates the middle colic artery and the transverse mesocolon?,29,93,46,20,36,65,15,28,65,61,93,21.0,29,47
+"What are the two main techniques for spleen-preserving distal pancreatectomy, and how do they differ?",58,122,124,92,84,114,24,46,66,86,47,43.0,58,127
+How does the robotic approach improve outcomes in spleen-preserving distal pancreatectomy compared to laparoscopy and open surgery?,44,43,97,42,50,45,14,37,70,32,78,28.0,44,157
+What are the indications for spleen-preserving distal pancreatectomy?,67,25,25,19,23,20,14,32,53,52,36,20.0,67,167
+What should be performed for patients with pNETs or IPMNs during spleen-preserving distal pancreatectomy?,39,102,29,16,29,29,9,29,47,49,42,3.0,39,144
+How is the splenic artery dissected and prepared during spleen-preserving distal pancreatectomy?,32,130,78,109,93,89,17,34,69,62,55,62.0,16,150
+"What is a common mistake during splenic artery dissection in spleen-preserving distal pancreatectomy, and how can it be prevented?",45,101,92,70,48,37,17,28,53,39,33,56.0,45,113
+"At what point during spleen-preserving distal pancreatectomy is intraoperative ultrasonography (IOUS) used, and for what purpose?",26,151,76,72,97,52,16,28,56,29,51,22.0,26,145
+How does the location of the lesion affect the dissection strategy in spleen-preserving distal pancreatectomy?,24,90,51,95,89,90,14,29,77,61,96,46.0,24,156
+Are the short gastric vessels typically preserved during opening of the gastrocolic ligament in spleen-preserving distal pancreatectomy?,24,49,42,27,15,19,10,32,56,1,19,18.0,24,93
+How is the pancreatic body and tail mobilized in spleen-preserving distal pancreatectomy?,55,75,57,159,46,36,14,45,70,39,37,11.0,55,158
+Why are Harmonic shears preferred for transecting a thick and soft pancreas during spleen-preserving distal pancreatectomy?,23,114,31,69,56,50,14,39,70,37,36,21.0,23,119
+What is the preferred approach for dissecting very distal lesions in spleen-preserving distal pancreatectomy?,45,48,89,10,57,18,11,33,60,37,16,2.0,45,52
+What is central pancreatectomy (CP) and what are its advantages?,53,105,66,71,50,109,16,43,80,107,48,56.0,53,143
+What are the three factors that limit the widespread adoption of the central pancreatectomy (CP)?,55,85,78,46,89,53,11,35,61,102,79,52.0,55,115
+When is better exposure of the pancreatic head required during a central pancreatectomy?,42,49,27,32,38,22,14,33,63,56,22,15.0,42,113
+How is the pancreatic neck prepared during central pancreatectomy?,83,155,247,261,81,69,13,33,56,35,50,44.0,83,152
+How are the main peripancreatic arteries prepared during central pancreatectomy?,90,77,166,87,78,56,12,29,58,13,46,45.0,90,120
+What is the ultimate goal of peripancreatic vascular dissection during central pancreatectomy?,38,41,38,20,31,32,12,29,61,33,16,28.0,38,115
+How is the retropancreatic tunnel completed during central pancreatectomy?,51,104,70,81,82,85,14,31,68,37,23,39.0,1,183
+How does the hanging maneuver facilitate parenchymal transection during central pancreatectomy?,33,85,42,53,32,48,12,32,64,30,51,39.0,33,184
+How does the location of the tumor affect the order of pancreatic transection during central pancreatectomy?,50,87,72,81,65,108,14,34,59,48,83,64.0,50,178
+Why is an intraoperative frozen section analysis performed before reconstruction in central pancreatectomy?,31,59,46,60,18,54,9,26,61,12,46,12.0,31,154
+How is the Roux-en-Y jejunal loop prepared during central pancreatectomy reconstruction?,46,74,62,52,48,57,20,37,57,22,74,49.0,46,176
+"When is the pancreatic duct stented before starting the reconstructive phase of central pancreatectomy, and why?",36,73,25,40,42,51,10,31,54,23,44,24.0,25,83
+What is the main advantage of enucleation over traditional pancreatic resections like PD or LP?,24,71,53,20,51,30,10,32,40,32,23,30.0,24,152
+"What is the most common complication following pancreatic enucleation, and what factors influence its risk?",34,49,62,36,41,45,14,30,55,83,39,39.0,34,190
+What are ideal tumor characteristics for considering enucleation in pNETs?,30,52,49,52,30,32,10,34,68,89,27,19.0,30,128
+What imaging modalities are typically included in the preoperative workup for pancreatic lesions?,14,26,90,11,83,42,12,26,73,10,187,28.0,14,115
+What are the main indications for pancreatic enucleation?,61,102,37,111,53,61,12,28,48,47,32,52.0,61,164
+How does fluorescence imaging aid in pancreatic enucleation?,21,129,38,115,62,66,15,37,53,40,45,48.0,21,183
+"When should preoperative insertion of a temporary endoscopic stent be considered, and why?",38,47,49,51,50,65,16,38,60,38,65,31.0,38,110
+What instruments and energy settings are preferred during tumor dissection in enucleation?,27,86,67,40,88,102,17,33,58,65,31,12.0,27,169
+What should surgeons pay attention to during tumor manipulation in pancreatic enucleation?,35,54,42,30,43,44,10,30,53,23,31,23.0,35,175
+Into how many stations are intrathoracic lymph nodes divided during general lung lobectomies?,11,76,24,2,33,12,10,21,43,13,12,9.0,11,24
+"Which lymph node stations are classified as mediastinal, cephalocaudal and aortic nodes (level 2) during lung lobectomies?",13,53,32,60,15,2,10,27,45,37,19,10.0,13,73
+"Which lymph node stations are classified as hilar, peripheral and intraparenchymal nodal groups (level 1) during lung lobectomies?",9,16,18,32,11,22,7,29,50,14,42,2.0,9,45
+Where are the main robotic ports and assistant’s trocars placed during lung lobectomies?,25,35,37,51,29,27,20,32,68,37,130,30.0,25,206
+What are the two primary approaches for general lung lobectomies?,22,77,85,44,56,24,9,23,48,45,16,15.0,1,100
+What are the key differences between the robotic VATS-like and full robotic approaches in general lung lobectomy?,53,138,163,96,42,69,18,33,65,90,185,58.0,53,164
+What are the two main approaches to vascular dissection required for anatomical lung lobectomy?,7,61,69,9,67,19,4,30,60,61,21,6.0,7,10
+Why is a clamping ventilation test performed before dividing a bronchus near its bifurcation in general lung lobectomies?,32,73,91,55,40,48,14,27,55,33,43,13.0,32,156
+Where are station 8 lymph nodes located in the context of general lung lobectomies?,10,36,37,31,25,10,10,23,48,18,17,11.0,10,73
+What approach is recommended when an incomplete fissure is encountered during lung lobectomies?,15,34,26,15,21,26,13,22,51,45,27,18.0,1,149
+When is CO2 insufflation beneficial during lung upper lobectomy?,33,59,83,70,36,20,11,23,50,76,15,16.0,33,107
+What are the suggested main robotic instruments for Lung Upper Lobectomies?,14,56,38,19,67,60,10,26,49,16,173,38.0,1,152
+What are the suggested main thoracoscopic instruments for Lung Upper Lobectomies?,10,20,25,14,28,21,8,23,52,71,23,30.0,10,107
+How should the patient be positioned for a right upper lobectomy?,52,71,70,41,53,87,16,36,60,18,31,44.0,1,126
+Which instruments are positioned in each port when using the da Vinci Xi system for a right upper lobectomy?,34,84,49,66,22,41,20,42,69,66,81,36.0,1,129
+What is the first step in a right upper lobectomy?,22,57,78,7,21,15,8,25,55,18,13,16.0,22,84
+What are the two main vessels that supply the upper lobe in a right upper lobectomy?,31,25,28,11,36,25,10,47,44,26,27,27.0,29,50
+"In the case of advanced tumors, why is the transfissure approach used to isolate the ascending artery during a right upper lobectomy?",27,99,41,44,41,65,17,43,68,49,101,21.0,27,10
+What is the first step in a left upper lobectomy?,19,56,42,17,15,19,8,32,60,18,19,12.0,19,103
+What is the recommended port placement for right lower and middle lobectomies?,12,76,85,65,39,80,15,44,80,25,71,21.0,12,3
+Through which port should the stapler be inserted in lower lobectomies?,11,12,12,4,12,12,10,28,44,12,12,10.0,11,70
+How is the stapler typically inserted during upper and right middle lobectomies?,28,92,50,17,18,16,12,33,66,25,15,22.0,28,119
+What is the first step in right lower lobectomies?,10,75,45,26,19,20,8,31,58,22,15,21.0,10,115
+Which mediastinal lymph node stations are commonly resected during right lower lobectomies?,16,18,46,19,18,18,5,28,51,18,34,14.0,16,3
+How is the arterial vascularization of the middle lobe structured in lung lobectomies?,48,81,87,76,49,86,13,40,48,27,49,50.0,48,191
+Which lymph node stations are typically involved in lymphadenectomy during pulmonary ligament preparation in left lower lobectomy?,13,21,26,4,18,18,9,26,48,20,34,18.0,13,122
+Which mediastinal lymph node stations are usually removed during left lower lobectomies?,17,18,33,7,18,20,10,24,57,15,21,10.0,17,3
+What should be avoided during dissection of station 5 in a left lower lobectomy?,27,59,28,19,43,18,12,32,55,11,18,6.0,27,101
+How are hiatal hernias classified?,85,80,98,72,80,43,8,34,75,14,21,16.0,85,127
+What are the suggested main robotic instruments for robotic paraesophageal hernia repair?,16,35,45,27,35,35,11,30,67,46,30,41.0,16,90
+What are the relative contraindications for robotic paraesophageal hernia repair?,35,50,55,40,48,23,10,27,52,105,29,28.0,35,105
+How should the patient be positioned for robotic paraesophageal hernia repair?,29,43,39,30,31,24,8,34,61,16,55,13.0,28,72
+Where should the ports be placed for robotic paraesophageal hernia repair?,43,103,109,73,76,52,10,40,80,18,31,28.0,43,137
+What is the first step in the robotic repair of paraesophageal hernias?,13,44,25,20,59,17,10,33,61,17,20,5.0,13,126
+Where should dissection be performed during left-sided mediastinal dissection in paraesophageal hernia repair?,18,42,32,13,21,28,14,26,47,23,18,6.0,18,113
+How can gastroparesis or dyspeptic symptoms be prevented during right crus dissection in paraesophageal hernia repair?,39,74,112,66,74,73,12,33,57,31,58,59.0,39,150
+What type of suture should be used for cruroplasty in paraesophageal hernia repair?,9,43,43,18,46,42,7,20,55,17,16,4.0,9,66
+How should the hiatal mesh be designed and fixed in paraesophageal hernia repair?,42,47,38,50,44,25,13,34,58,36,82,29.0,42,184
+What are the three main aspects that play an important role in favor of robotics in radical right colectomy with complete mesocolic excision?,54,143,85,57,67,26,11,31,67,58,26,42.0,54,112
+What are the suggested main robotic instruments for robotic radical right colectomy with complete mesocolic excision (CME)?,26,46,54,40,75,54,9,26,64,98,123,41.0,26,69
+Describe how the patient is placed and how the table is tilted in a Radical Righy Colectomy?,25,67,37,21,24,53,7,29,68,33,38,54.0,25,10
+What are the best tools for detaching the omentum from the colon and dividing the omentum itself in right colectomy with complete mesocolic excision (CME)?,28,66,28,141,67,80,5,29,68,85,40,24.0,1,118
+What makes possible to have an open-like technique in radical right colectomy with CME?,90,93,35,23,99,70,12,27,69,66,56,36.0,90,208
+What surgical landmarks must be identified during the detachment of the mesentery of the ascending colon and flexure from the retroperitoneum in radical right colectomy with CME?,43,75,52,29,59,68,5,27,59,38,167,41.0,1,128
+What surgical landmarks should be identified during the mobilization of the flexure in radical right colectomy with CME?,20,138,68,68,62,37,6,24,69,32,175,18.0,20,145
+"Why is the extended lymphadenectomy referred to as ""complete"" in radical right colectomy with CME?",39,75,59,52,49,58,19,23,63,67,62,41.0,39,143
+What is the purpose of the near-infrared indocyanine green (ICG) perfusion test in radical right colectomy with CME?,19,137,96,37,74,74,13,25,64,55,77,12.0,19,108
+Why is the mobilization of the splenic flexure a critical technical aspect in left colectomy?,133,104,131,105,61,51,14,21,64,42,66,52.0,133,151
+What are the suggested main robotic instruments for robotic left colectomy?,25,45,62,42,56,38,10,22,64,73,122,40.0,25,171
+What is the most common sequence of steps for Phase A in left colectomy?,29,56,56,29,34,37,11,27,61,50,52,37.0,29,84
+What are the four possible dissection pathways for mobilizing the left colonic flexure in left colectomy?,90,150,45,101,80,104,6,25,70,79,46,34.0,90,132
+Where is the most favorable site to begin lateral-to-medial dissection of the left colonic flexure in left colectomy?,34,43,46,20,30,24,11,25,63,21,23,7.0,34,102
+What is the appropriate patient positioning for Phase B of left colectomy?,59,64,77,18,103,13,9,27,58,18,35,25.0,1,3
+Why it is important not to divide the IMA too close to the aorta during a left colectomy?,29,55,55,52,39,33,11,23,47,29,74,16.0,1,10
+Which two anatomical landmarks guide central lymphadenectomy during Phase B of left colectomy?,21,34,41,13,8,32,12,22,62,25,26,4.0,21,54
+What incision is typically used for specimen extraction in left colectomy?,19,94,35,5,62,62,7,22,49,13,14,17.0,19,3
+What preoperative assessments are required for a patient with pathologically diagnosed rectal cancer?,63,79,87,41,56,46,9,42,64,132,177,24.0,63,188
+"Describe how the patient is placed, tilted, and the position of both arms to maximize the working space for the surgical staff for rectal cancer surgery",47,91,54,41,48,66,13,42,65,44,80,45.0,47,123
+What is the port placement strategy for total mesorectal excision using the da Vinci Xi system?,49,99,63,51,84,67,17,54,81,60,133,42.0,1,3
+When should the mobilization of the left colonic flexure be performed during total mesorectal excision?,43,86,26,27,79,19,10,27,48,27,18,22.0,1,10
+Which nerves are responsible for the sympathetic innervation in the pelvic region during total mesorectal excision?,50,90,61,15,43,20,7,32,63,27,22,22.0,50,56
+What is the first measure to manage an injury to the presacral vein during total mesorectal excision?,60,25,26,12,23,23,12,31,58,20,19,16.0,60,3
+"What technique, developed by Kyungpook National University, is effective for deep posterior rectal dissection in total mesorectal excision, and what are its key features?",72,86,75,70,59,57,14,38,61,96,76,31.0,72,10
+What is the port placement and robotic docking for rectal cancer surgery?,45,157,148,109,73,72,15,43,71,40,109,48.0,1,3
+How should instruments be positioned when using the SP robotic system for rectal cancer surgery?,114,93,74,118,124,53,16,35,56,47,102,64.0,1,219
+How does the shape and size of the left adrenal gland compare to the right adrenal gland?,22,22,27,19,21,21,14,30,43,13,24,26.0,22,50
+What are the robotic instruments used in an adrenalectomy procedure?,36,93,56,43,69,36,11,20,55,54,23,39.0,36,108
+What are the sequential steps for performing a robotic left adrenalectomy?,88,158,101,441,26,164,18,37,65,112,149,55.0,88,3
+What are the consequences of inadequate mobilization and retraction of the pancreatic body and tail during left adrenalectomy?,40,54,61,22,40,29,11,30,63,61,174,32.0,40,205
+What is the most common variation of the left adrenal vein?,26,29,34,19,29,29,13,26,63,20,18,29.0,26,65
+What is the landmark to identify the left adrenal gland during a robotic left adrenalectomy?,11,54,36,4,11,19,19,30,63,16,17,4.0,11,117
+"What is the arterial blood supply of the left adrenal gland, and what are the origins of each artery?",40,45,48,33,39,43,18,36,44,48,55,59.0,40,10
+What robotic instruments are required for robotic inguinal hernia repair?,28,30,39,29,67,27,11,25,56,50,22,3.0,28,100
+What nerves are relevant to the the inguinal region in an inguinal hernia surgery?,18,69,81,17,22,22,8,25,50,10,42,18.0,1,177
+Which nerves are considered endangered in a laparoscopic inguinal hernia repair?,28,29,34,15,25,29,10,28,58,13,73,22.0,28,40
+Which nerves are at risk of injury during an open inguinal hernia repair?,24,24,28,13,20,23,9,28,52,14,23,21.0,24,35
+What are the borders of the triangle of doom in inguinal hernia repair?,34,26,28,13,24,28,19,44,71,28,25,24.0,34,66
+What are the main robotic instruments used in ventral hernia repair?,38,36,53,33,54,38,10,30,46,15,20,44.0,38,137
+Where does the rectus abdominis muscle originate in the context of ventral hernia repair?,21,59,48,7,32,19,17,30,42,13,12,9.0,21,47
+Which muscles form the fibers that cover the rectus abdominis muscle?,19,54,32,20,32,20,8,25,41,16,38,18.0,19,10
+What is the distance between the arcuate line and the umbilicus in ventral hernia repair?,10,76,10,7,31,10,11,30,63,17,17,10.0,10,94
+What is the consequence of leaving a portion of the sac during ventral hernia repair?,16,23,40,12,16,4,7,29,47,17,17,10.0,16,108
+Where does linea semilunaris run in the context of ventral hernia repair?,24,65,43,27,56,20,20,34,59,17,17,11.0,24,135
+What are the key instruments required for performing a robotic Ivor-Lewis esophagectomy?,39,103,122,112,105,61,12,24,58,50,185,39.0,39,137
+What are the indications and contraindications for using the robotic approach in Ivor-Lewis esophagectomy?,44,68,62,41,62,59,17,28,74,89,40,47.0,44,127
+What is the patient positioning and port setup during the abdominal phase of the robotic Ivor-Lewis esophagectomy?,84,147,131,131,93,83,17,37,66,49,82,42.0,84,138
+What role does the Penrose drain play during the abdominal phase of Ivor Lewis esophagectomy?,21,122,32,53,80,69,15,20,51,21,28,33.0,21,93
+What is the typical duration for the preliminary dissection of the hiatus in Ivor Lewis esophagectomy?,14,18,39,3,21,19,12,16,55,19,17,17.0,1,6
+What is the recommended technique for dissecting the short gastric vessels during Ivor Lewis esophagectomy?,26,117,159,69,48,81,12,27,78,45,20,45.0,26,178
+How is gastric the conduit created during the Gastric conduit creation and transhiatal mediastinum dissection completion in the Ivor Lewis esophagectomy?,28,152,243,188,187,96,16,28,65,28,40,52.0,28,102
+Why is indocyanine green (ICG) fluorescence important during gastric conduit creation in Ivor Lewis esophagectomy?,16,47,37,53,55,68,12,26,67,22,48,22.0,16,146
+"What is the purpose of the 30 degrees and 0 degrees scopes during the abdominal phase of robotic Ivor-Lewis esophagectomy, and when is each used?",49,71,53,62,64,75,23,32,48,29,98,52.0,49,135

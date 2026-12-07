@@ -1,0 +1,15 @@
+system,n,median_words,q1,q3,mean_words
+Ground Truth (Experts),305,26.0,16.0,43.0,33.7
+RASRAG | Mistral-7B-Instruct-v0.3,305,57.0,34.0,85.0,63.9
+RASRAG | Gemini-2.5-Pro,305,47.0,29.0,75.0,58.3
+RASRAG | GPT-5,305,32.0,17.0,61.0,45.5
+RASRAG | MedGemma,305,39.0,22.0,58.0,45.9
+RASRAG | OpenBio,305,32.0,21.0,60.0,42.4
+Proprietary LLMs (raw) | GPT-4o,305,13.0,11.0,16.0,13.3
+Proprietary LLMs (raw) | GPT-5,305,27.0,19.0,33.0,26.4
+Proprietary LLMs (raw) | Gemini-2.5-Pro,305,58.0,51.0,65.0,58.2
+Fine-tuned LLMs (raw) | MedGemma,305,31.0,19.0,50.0,40.7
+Fine-tuned LLMs (raw) | OpenBio,305,36.0,20.0,58.0,50.7
+Other RAGs | Linq-Embed-Mistral,303,24.0,14.0,41.0,27.2
+Other RAGs | MedGraph + GPT-5,305,23.0,12.0,38.0,29.0
+Other RAGs | PaperQA + o4-mini,305,115.0,63.0,150.0,108.8

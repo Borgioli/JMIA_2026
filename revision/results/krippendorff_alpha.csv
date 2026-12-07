@@ -1,0 +1,5 @@
+system,alpha_interval,ci95,units,raters,missing_ratings
+RASRAG+Mistral-7B,0.675,0.574 to 0.753,305,3,0
+Reference,0.501,0.414 to 0.572,305,3,0
+GPT-4o,0.592,0.528 to 0.653,305,3,0
+GPT-5,0.489,0.412 to 0.567,305,3,0

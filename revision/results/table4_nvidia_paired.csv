@@ -1,0 +1,5 @@
+comparison,n,mean_diff,q_lo,q_hi,better,equal,worse,p_lo,p_hi
+RASRAG+GPT-5 − GPT-5,305,0.3025,0.2733,0.3315,220,75,10,0.2616,0.3465
+RASRAG+medGemma − medGemma,305,0.3992,0.3597,0.4382,240,39,26,0.3471,0.4492
+RASRAG+OpenBio − OpenBio,305,0.3754,0.3389,0.4125,232,54,19,0.3187,0.4298
+RASRAG+Gemini-2.5-Pro − Gemini-2.5-Pro,305,0.2254,0.1861,0.2638,198,69,38,0.1726,0.2776

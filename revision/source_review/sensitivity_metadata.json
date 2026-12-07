@@ -1,0 +1,46 @@
+{
+  "input_sha256": "6c6e0fd5ce8a764dedfb3787d6c0274e0b3b9ea43c5db6d2a049f568f1502cf1",
+  "numpy_version": "2.2.6",
+  "resampling_unit": "question; all three grader scores retained together; paired systems",
+  "scope": "question bootstrap only, not procedure-cluster bootstrap",
+  "grades_changed": false,
+  "rescoring_performed": false,
+  "results": [
+    {
+      "analysis": "Original 305 questions",
+      "n_questions": 305,
+      "excluded_ids": "",
+      "mean_RASRAG": 8.429508196721311,
+      "mean_Reference": 7.997814207650274,
+      "paired_difference": 0.43169398907103823,
+      "ci95_low": 0.1824863387978142,
+      "ci95_high": 0.6656010928961745,
+      "bootstrap_replicates": 10000,
+      "seed": 2026
+    },
+    {
+      "analysis": "Exclude documented Q127 pairing error",
+      "n_questions": 304,
+      "excluded_ids": "Q127",
+      "mean_RASRAG": 8.43421052631579,
+      "mean_Reference": 8.015350877192983,
+      "paired_difference": 0.41885964912280704,
+      "ci95_low": 0.17543859649122803,
+      "ci95_high": 0.6524396929824557,
+      "bootstrap_replicates": 10000,
+      "seed": 2026
+    },
+    {
+      "analysis": "Exclude three source-identified question-reference mismatches",
+      "n_questions": 302,
+      "excluded_ids": "Q074;Q103;Q127",
+      "mean_RASRAG": 8.426048565121414,
+      "mean_Reference": 8.039735099337749,
+      "paired_difference": 0.38631346578366454,
+      "ci95_low": 0.14679911699779247,
+      "ci95_high": 0.6247516556291387,
+      "bootstrap_replicates": 10000,
+      "seed": 2026
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+user_input,nv_accuracy
+"During a robotic pancreaticoduodenectomy (Whipple), from where is the robot docked, which arms are placed on the patient’s right, and what patient position is used?",0.5
+What is alchalasia?,1.0
+In Extralevator Abdominoperineal Resection how is the levator transection continued?,1.0
+"in robotic colorectal surgery, during splenic flexure mobilization , which robotic arms are aligned to minimize external collisions?",0.25
+What Should be done once the specimen is accommodated into the bag in a Robot-Assisted Splenectomy?,0.5
+"In robotic donor nephrectomy, what is the minimum donor age in the USA and does ABO incompatibility preclude transplantation?",1.0
+"In robotic donor nephrectomy, who gives final approval for a potential donor and which kidney is usually chosen?",1.0
+"In robotic assisted minimally invasive esophagectomy what should be done After visualizing and confirming the location of the
+right gastroepiploic arcade?",1.0
+"In robotic donor nephrectomy (left), what incision, ports, and insufflation are used?",0.5
+"In robotic donor nephrectomy (left), how is the left colon mobilized to expose the kidney safely?",1.0
+"In robotic donor nephrectomy (left), how is the ureter identified and handled to preserve blood supply?",1.0
+"In robotic donor nephrectomy (left), how are the renal vein and adrenal vein managed?",0.75
+"In robotic donor nephrectomy (left), where is the ureter divided and what precautions are taken during posterior mobilization?",1.0
+For robotic-assisted right donor nephrectomy how is the patient placed?,0.75
+"In robotic donor nephrectomy (right), when is the right kidney selected and what setup differences may occur?",1.0
+"In robotic thyroidectomy, which robotic arms and instruments are used, and how are the superior thyroid vessels managed to protect the external branch of the superior laryngeal nerve?",0.75
+"In robotic thyroidectomy, how is the central compartment addressed and the RLN protected around Berry’s ligament?",1.0
+"In robotic thyroidectomy, how is  thyroid gland retracted ?",0.75
+What is te major compliaction rate following a robotic thyroidectomy?,1.0
+"In robotic MRND (gasless transaxillary), how are the robot positioned and docked to prevent arm collisions, including camera orientation and arm configuration?",0.5
+"In Robotic Roux-en-Y, how is the 20 mL gastric pouch created and which vessels must be preserved for pouch perfusion and the gastrojejunal anastomosis?",1.0
+"In Robotic Roux-en-Y, how is the gastrojejunal anastomosis constructed (orientation, layers, instruments, suture type, and the role of robotic arms)?",0.5
+"In Robotic Roux-en-Y, how is the jejunojejunostomy formed and what closures/checks are performed immediately afterward?",1.0
+The three most common procedures performed for weight loss in the United States and universally?,1.0
+"In Robotic Roux-en-Y, what learning-curve limitations are noted and what practical strategies are recommended for surgeons new to robotics?",1.0
+"In Rectal Division and anastomosis, how is initial exposure obtained and what table positioning is used to visualize the field?",0.75
+"In Rectal Division and anastomosis, how is the robot positioned and docked relative to the patient, and how should the arms be arranged before starting?",0.5
+"In Rectal Division and anastomosis, which instruments are assigned to robotic arms 1–3, and what are the key steps for IMA/IMV division and left colon mobilization?",0.5
+"In Rectal Division and anastomosis, how is the splenic flexure mobilized to minimize external collisions between arms, and what is the assistant’s role?",1.0
+"In Rectal Division and anastomosis, how is pelvic TME executed (port reassignments, assistant usage, key dissection planes, and nerve preservation), and what maneuvers improve exposure?",1.0
+"In robotic Single-Port Colorectal Surgery, how is the patient positioned and where is the patient-side robotic cart placed and angled?",1.0
+"In robotic Single-Port Colorectal Surgery, how is the single-port access constructed and which trocars and instruments are assigned to each glove finger/arm?",0.75
+"In robotic Single-Port Colorectal Surgery, how are the IMA and IMV managed, and what is the purpose of temporarily sparing the IMV during medial-to-lateral mobilization?",1.0
+"In robotic Single-Port Colorectal Surgery, which structures are identified and preserved during medial-to-lateral dissection, and how far is the left colon mobilized?",0.75
+"In robotic Single-Port Colorectal Surgery, what are the steps for division, specimen exteriorization, anvil placement, port reconstruction, and completion of the anastomosis?",1.0
+"In Robotic Transanal Surgery, what preoperative evaluations and staging determine candidacy, and when is TAMIS appropriate versus standard resection or palliation?",1.0
+"In Robotic Transanal Surgery, how is the patient positioned and which lens orientation is preferred for posterior vs. anterior lesions?",1.0
+"In Robotic Transanal Surgery, how is transanal access established and the system docked (GelPOINT path components, cannulas/trocars, paralysis, CO₂ settings, and cart position)?",1.0
+"In Robotic Transanal Surgery, how is the local excision performed and how is smoke managed without collapsing the rectal lumen?",0.75
+"In Robotic Transanal Surgery, how is the specimen retrieved and what is recommended for the rectal wall defect?",0.5
+"In robotic Right Colectomy, what are the main indications (benign/malignant) and typical operative settings (elective vs urgent/emergent examples)?",1.0
+What is the first step of hte robotic sleeve gastrectomy?,1.0
+What are the disadvantages of laparoscopic Splenectomy compared?,1.0
+"In robotic Right Colectomy, how is mobilization continued off the retroperitoneum, and where are the ileal mesentery and terminal ileum divided?",0.75
+"In robotic Right Colectomy, how is lateral mobilization completed (paracolic gutter to hepatic flexure), how is the omentum managed, and how is the transverse colon divided?",0.75
+"In robotic Adrenalectomy, how is the robot positioned for docking, and what table adjustments may be needed based on adrenal location?",0.75
+"In robotic Adrenalectomy (posterior retroperitoneal), how is the patient positioned and which instruments/ports are used to begin dissection?",1.0
+"In robotic Adrenalectomy (posterior retroperitoneal), what is the preferred dissection sequence and how is the adrenal vein controlled, including the assistant’s role?",0.75
+"In robotic Adrenalectomy, how is the specimen retrieved and how are access sites closed at the end of the case?",1.0
+"In robotic Adrenalectomy, where is the initial optical trocar placed, when is the posterior retroperitoneal approach preferred, and what is meant by hybrid vs totally robotic?",1.0

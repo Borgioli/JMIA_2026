@@ -1,0 +1,98 @@
+{
+  "review_date": "2026-12-07",
+  "reviewer": "Codex AI-assisted source review",
+  "scope": "45 questions selected by absolute mean-grade difference >=3, assessed against original graded wording and local source chapters",
+  "author_consensus_obtained": false,
+  "final_clinical_adjudication": false,
+  "grades_changed": false,
+  "category_counts": {
+    "RASRAG error or omission": 23,
+    "Concordant core; grading discrepancy": 18,
+    "Mixed sequence; adjudication required": 1,
+    "Reference-answer mismatch": 3
+  },
+  "specific_clinical_checks": [
+    "Q135",
+    "Q116",
+    "Q006",
+    "Q232",
+    "Q147",
+    "Q191",
+    "Q054"
+  ],
+  "mixed_unresolved_cases": [
+    "Q232"
+  ],
+  "source_pdf_hashes": {
+    "Chapter 21_ Roux-en-Y Gastric Bypass.pdf": {
+      "sha256": "8d265a2bbd44733af900ec6f16e43125cf81a246a053da3648b1463d9495fbb0"
+    },
+    "Chapter 10_ Nipple-Sparing Mastectomy_ (Off-Label Indication).pdf": {
+      "sha256": "84a5f9510615d9168d94c6b068854fd2984aa61322ad1a1ac2a7bb7e34cec66e"
+    },
+    "Chapter 13_ Radical Esophagectomy with Extended Mediastinal Lymphadenectomy.pdf": {
+      "sha256": "dcfe9e4f512e30d5d18e99f57bbb2a5454292d9f80035141a2b1ca79f02352b6"
+    },
+    "Chapter 29_ Radical Antegrade Modular Pancreatosplenectomy.pdf": {
+      "sha256": "6d148d51824f2fff1984ce4bf580157bf7a72b9898e41c2ddb1f8c093575f267"
+    },
+    "Chapter 8_ Gasless Transaxillary Thyroidectomy_ (Off-Label Indication).pdf": {
+      "sha256": "912e1e2b3a371b009cf57e2c1be0218681baecb254594d3c55fd851cf8cfb561"
+    },
+    "Chapter 20_ Sleeve Gastrectomy.pdf": {
+      "sha256": "b5860aea6abda03146d941b0090d5e9e93f9f0dcb562d71d6062ca9e869d3763"
+    },
+    "Chapter 42_ Left Adrenalectomy.pdf": {
+      "sha256": "186bdd6ae7891566c447d8c8737f54f4d74b35aefc62b4fc6f1c3aa4d34b46ad"
+    },
+    "Chapter 24_ Left Colectomy.pdf": {
+      "sha256": "1144b33d5709fcfdb5c2a0f8e2225758275c9fd0a01ac8f6e8609055683ccdf1"
+    },
+    "Chapter 23_ Radical Right Colectomy with Complete Mesocolic Excision (CME).pdf": {
+      "sha256": "2d6bfabba276606293c9ed8dff9a89b1beffd6e10348f2489fb994f6868ce7dd"
+    },
+    "Chapter 30_ Spleen-Preserving Distal Pancreatectomy.pdf": {
+      "sha256": "b8d54569df82d43b042b58a67c1996ab9312856fd0a23485ae7cad69ec09d1c7"
+    },
+    "Chapter 28_ Pancreaticoduodenectomy.pdf": {
+      "sha256": "18faa3f9626243a742e9fc6a70d7603e522daa643b55a8be5462086f72c3e185"
+    },
+    "Chapter 9_ Transoral Thyroidectomy_ (Off-Label Indication).pdf": {
+      "sha256": "99b17d9263e2dfe1c588bed7be73fa25aaf4a205b14221879033652e9382c6b5"
+    },
+    "Chapter 11_ Extended Thymectomy for Myasthenia Gravis and Thymoma.pdf": {
+      "sha256": "a9bf515523e5b86cd43d5a5d58b58f25a54a76160a5debef6482f17f235c2a1f"
+    },
+    "Chapter 16_ Heller Myotomy with Modified Dor Fundoplication.pdf": {
+      "sha256": "77f2d908b8ccebf475db8095752421167facb19fd39cbb3e69407d0be5d3dc9f"
+    },
+    "Chapter 46_ Donor Nephrectomy.pdf": {
+      "sha256": "4a4a902a897e36f6e0f4cb5c2439c3471d2c7eedcbcf709fe28078e49f513cae"
+    },
+    "Chapter 19_ D2 Total Gastrectomy.pdf": {
+      "sha256": "bf5b86db9fabb973d9b9d7dcffcdc2818df4ffda14de7ab1add60ff527733fa7"
+    },
+    "Chapter 47_ Kidney Transplant.pdf": {
+      "sha256": "28897bf36557a3e3f616d81c618adb64bc5d522d888a66a3deb6bee7856286b8"
+    },
+    "Chapter 18A_ Lung Upper Lobectomies.pdf": {
+      "sha256": "b69c4043456c330030720181d4d7e7ad92368a006aead213b1a043a62165cc2f"
+    },
+    "Chapter 12_ Ivor-Lewis Esophagectomy.pdf": {
+      "sha256": "17ca6798784f8cef865c680beeddc2d166611ff9b85fb5e8cadcd1521fb84004"
+    },
+    "Chapter 17_ Lung Lobectomies_ General Principles and the Total Port, Transfissure Approach (Fissure First).pdf": {
+      "sha256": "5055be77b98bb16ead69734a44a3606b98e8b9d12f26978fbc56d15555c94ceb"
+    },
+    "Chapter 32_ Enucleation of Pancreatic Tumors.pdf": {
+      "sha256": "ff659b85010336dcf4175adb9fc3fd63d153241acded3cb8f4fd06fd7ba63830"
+    },
+    "Chapter 18B_ Lung Lower Lobectomies.pdf": {
+      "sha256": "c8c8d3e5a9d8cabd640241f5d8b7301eb6a8dcebe5dc3ea44b8a9b3ded13c6b8"
+    },
+    "Chapter 48_ Pancreas Transplant.pdf": {
+      "sha256": "742b824416392062cd419d810d9a27c2aed27f3dd4029e743de2db322fc92050"
+    }
+  },
+  "input_csv_sha256": "b6ca0f665510cbe055f55a1189bc910dbc5b90cba12c7918c05fc27c8a1ee672"
+}

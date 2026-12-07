@@ -3,7 +3,7 @@
 
   
 ## Repository Description 
-This repository provides all the code used for the research: **RASRAG: A Domain-Specific RAG Framework and Benchmark for Robotic-Assisted Surgery**. We plan to publicly share all documents upon paper acceptance.
+This repository provides code and benchmark materials for the research: **RASRAG: A Domain-Specific RAG Framework and Benchmark for Robotic-Assisted Surgery**. The tagged revision snapshot **v1.0-JMAI** includes the Q022 clarification, Q127 correction, revised scores and analysis scripts. See [revision materials and reproducibility status](revision/README.md).
 
 You may find the following documents:
 
@@ -12,6 +12,8 @@ You may find the following documents:
 ![plot](./hist_grades.png)
 
   **Correction, item Q127 (sheet *QA_for_surgeons*, row 129).** When the surgeon set was assembled (May 2025), the question text of Q127 was overwritten with the question of Q123 ("Which arteries supply the lateral hemi-circumference of the nipple–areola complex?"); its reference answer was not changed. The original question is restored in this release: "How is the tumescent injection used during anterior mammary gland tunneling, and what role does electrocautery play in this step?" All generated answers, the blinded sheet (*QA_for_surgeons_blind*), the *mapping* and *Grades* sheets, and the reported results were obtained with the duplicated text, so for Q127 the systems answered Q123's question and were graded against the tumescent-injection reference. Q123 and Q127 are excluded from the RAGAS metrics (Table 1) and from three Table 2 rows; see Table S4 of the paper.
+
+  **Clarification, item Q022 (sheet *BenchMark*, row 23).** The column *Clarified question (post-evaluation)* adds: "During gastrocolic ligament division in a sleeve gastrectomy, how far from the pylorus does the dissection extend, marking where the staple line will later start?" The original question remains in the *Question* column. All responses, grades and reported analyses use the original wording; this clarification was added after evaluation.
 
 - **ras_qa_rag_eval.xlsx**: This file contains the evaluation results for all models discussed in Table 1. The *retrieved contents* from RASRAG have been removed, as they could be used to reconstruct the full dataset. These tables were generated using the RAGAS framework (see Section 3.1 for more details).
 
