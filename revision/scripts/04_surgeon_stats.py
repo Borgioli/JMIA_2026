@@ -20,7 +20,8 @@ Method (as described in revised Section 2.5.1):
     question and averaged across questions;
   * question bootstrap: resample questions with replacement; every resampled question carries
     all ratings of all systems (pairing and repeated ratings preserved);
-  * two-stage bootstrap: resample procedures, then questions within each sampled procedure.
+  * two-stage bootstrap: resample the 30 Table S1 procedures, then questions within each
+    sampled procedure; lung chapters 17, 18A and 18B form one procedure.
 Rubric categories from the total: 0 = incorrect, 1-7 = partially correct, 8-10 = correct.
 """
 import argparse
@@ -29,6 +30,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from procedure_grouping import group_procedures
 
 ap = argparse.ArgumentParser()
 ap.add_argument("files", nargs="+")
@@ -57,7 +59,7 @@ print("Systems:", systems, "| outcomes:", OUTCOMES)
 
 # ---------- question x system means ----------
 qmeans = long.groupby(["qkey", "system"])[OUTCOMES].mean().unstack("system")
-proc = long.groupby("qkey")["procedure"].first().reindex(qmeans.index).fillna("NA").values
+proc = group_procedures(long.groupby("qkey")["procedure"].first().reindex(qmeans.index).fillna("NA")).values
 n_q = len(qmeans)
 complete = qmeans["total"].notna().all(axis=1)
 if not complete.all():
@@ -72,6 +74,9 @@ def boot_idx_q():
 procs = pd.Series(proc)
 proc_groups = {p: np.flatnonzero(procs.values == p) for p in procs.unique()}
 plist = list(proc_groups)
+if n_q == 305:
+    assert len(plist) == 30, f"Expected 30 procedures, found {len(plist)}"
+print(f"Procedure-bootstrap grouping: {len(plist)} procedures (Table S1 taxonomy)")
 
 
 def boot_idx_2stage():

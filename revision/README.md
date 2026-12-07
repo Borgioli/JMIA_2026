@@ -1,4 +1,4 @@
-# JMAI R1 revision snapshot — v1.1-JMAI
+# JMAI R1 revision snapshot — v1.2-JMAI
 
 This snapshot adds the post-evaluation Q022 clarification, revised analysis data and scripts, and the source review to the code fixes and Q127 correction already in the repository. It freezes the available revision materials on 7 December 2026. The agreement analysis uses the paper’s historical calibrated ratings and reports RASRAG α = 0.793.
 
@@ -8,6 +8,8 @@ This snapshot adds the post-evaluation Q022 clarification, revised analysis data
 | --- | --- |
 | `../JMIA.xlsx` | Benchmark, stored model responses, blinded evaluation and historical grades. Q127's question is corrected in `QA_for_surgeons`; Q022's clarification is a separate column in `BenchMark`. |
 | `data/ratings_long.csv` | Available anonymized rating snapshot: 305 questions × four systems × three graders (G1–G3), 3,660 totals. Exported from the study's agreement worksheet; original evaluated question wording retained. |
+| `data/procedure_groups.csv` | Chapter-to-procedure mapping used by both bootstrap scripts and Table S1. |
+| `results/table_S6_bootstrap_intervals.csv` | Primary question-bootstrap and 30-procedure sensitivity intervals for the eight reported comparisons. |
 | `data/response_length_per_question.csv` | Word counts for the stored responses, in the same 305-question order as the ratings. |
 | `data/nvidia_inputs/` | Question, reference and stored response used for each November 2026 re-judging configuration. One CSV per configuration, exported from the archived input workbook without changing values. |
 | `data/nvidia_trials/` | Item-level Answer Accuracy scores for five trials per configuration. Question order is checked against the corresponding input CSV. |
@@ -39,7 +41,7 @@ python scripts/05_automated_eval_checks.py ragas ../ras_qa_rag_eval.xlsx --expec
 
 For answer-length analyses, copy `data/ratings_long.csv` and `data/response_length_per_question.csv` into a new output directory, then run `python scripts/08_length_and_disagreements.py --dir <that-directory>`. Its review-set CSV contains empty classification fields for a fresh review; the completed provisional source review is in `source_review/Table_S4_evidence.csv`. The 178-item any-rater and 100-item majority-category diagnostic sets differ from the manuscript's 45-item absolute-difference set.
 
-Paired differences use 10,000 bootstrap resamples with seed 2026. Agreement is a separate historical calibrated-score analysis, documented in `agreement/README.md`. Procedure bootstraps use the 32 original chapter labels in the rating export; the descriptive distribution combines the lung chapters into 30 procedure groups. They are different groupings.
+Paired differences use 10,000 bootstrap resamples with seed 2026. Agreement is a separate historical calibrated-score analysis, documented in `agreement/README.md`. Procedure bootstraps and the descriptive distribution both use the 30 procedures in Table S1. Lung chapters 17, 18A and 18B form one procedure; `data/procedure_groups.csv` records the mapping from the original chapter labels.
 
 ## Reported agreement result
 
@@ -54,3 +56,7 @@ Historical model checkpoint revisions and some run-specific settings were not re
 ## Validation of this snapshot
 
 The packaged surgeon-statistics, corrected NVIDIA summary, Figure 9 summary and reference-mismatch sensitivity scripts were run on the supplied inputs. Their saved numerical tables match the corresponding revision outputs. The original Q022 question, all historical responses and grades, and every other pre-existing benchmark cell are preserved relative to the parent revision. Q022 adds only its clarification header and text.
+
+## Procedure-level sensitivity analysis
+
+The primary surgeon comparison remains RASRAG − reference = 0.43 points (95% question-bootstrap CI 0.18–0.67). Using the same 30-procedure grouping as Table S1, the procedure-level sensitivity interval is −0.02–0.84. It includes zero, indicating greater uncertainty after accounting for procedure grouping. Both the surgeon-grade and NVIDIA-score analyses use this grouping. The source ratings, model outputs, point estimates and reported calibrated agreement are unchanged. `results/bootstrap_metadata.json` records the resampling settings and validation.

@@ -4,7 +4,7 @@ This table transcribes the revision manuscript settings and identifies the relea
 
 | Component | Setting | Evidence/location |
 | --- | --- | --- |
-| Code revision | Tag v1.1-JMAI; use git rev-parse v1.1-JMAI^{commit} to obtain its full commit ID | Repository tag |
+| Code revision | Tag v1.2-JMAI; use git rev-parse v1.2-JMAI^{commit} to obtain its full commit ID | Repository tag |
 | Benchmark | 305 evaluation items; Q127 original question restored in QA_for_surgeons; Q022 post-evaluation clarification in BenchMark. The original benchmark stores chapter labels; detailed locators are supplied for the source-review cases. | JMIA.xlsx; source_review/Table_S4_evidence.csv |
 | Source textbook | Ref. (29), online edition on AccessSurgery (McGraw Hill, 2023), chapters accessed 13 September 2024; 30 procedure chapters indexed as published; passages not redistributed | Section 2.1 |
 | Text units | RecursiveCharacterTextSplitter (langchain-text-splitters 0.3.6); STU 1,000 and BTU 10,000 characters, overlap 1 character; text split page by page | Manuscript Section 2.1; chunking source is not included in this tag |
@@ -37,3 +37,7 @@ The November 2026 re-judging used the corrected first-word handling, RAGAS 0.2.1
 ## Reported agreement analysis
 
 The paper reports interval Krippendorff alpha on historical calibrated scores. The RASRAG point estimate is 0.793, reproduced from the archived matrix and historical function in `agreement/`. The original totals are used for grade distributions and paired comparisons. See `agreement/README.md` for reproduction coverage.
+
+## Paired bootstrap grouping
+
+The primary analysis resamples questions; the sensitivity analysis resamples the 30 Table S1 procedures and then questions within each sampled procedure. The three lung-lobectomy chapters (17, 18A and 18B) are one group. Each resampled question retains paired system scores and, for surgeon grades, all three ratings. Both analyses use 10,000 resamples with seed 2026. `data/procedure_groups.csv` fixes the mapping.

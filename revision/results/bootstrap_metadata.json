@@ -1,0 +1,24 @@
+{
+  "procedure_groups": 30,
+  "source_chapter_labels": 32,
+  "question_count": 305,
+  "grouping": "Table S1; Chapters 17, 18A and 18B merged into one lung-lobectomy procedure",
+  "bootstrap_replicates": 10000,
+  "seed": 2026,
+  "primary_analysis": "paired question bootstrap",
+  "sensitivity_analysis": "resample procedures, then questions within sampled procedures; retain paired systems and three grader ratings",
+  "RASRAG_reference_difference": 0.432,
+  "primary_ci": [
+    0.18,
+    0.67
+  ],
+  "procedure_ci": [
+    -0.02,
+    0.84
+  ],
+  "question_inputs_unchanged": true,
+  "surgeon_primary_intervals_unchanged": true,
+  "automated_primary_interval_note": "NVIDIA question and procedure draws use the existing shared RNG. Changing cluster grouping changes subsequent RNG positions, giving small Monte Carlo differences in later question CIs; all tables were regenerated consistently.",
+  "calibrated_agreement_unchanged": true,
+  "grouping_sha256": "9821c7d46edc3a63c991cb622cdb022dc5ab2c076c915c26280fb18eb4d2db1f"
+}

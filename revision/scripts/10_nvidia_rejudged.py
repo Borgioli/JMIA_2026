@@ -16,6 +16,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from procedure_grouping import group_procedures
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--runs", default="data/nvidia_trials")
@@ -99,7 +100,10 @@ if Path(a.ratings).exists():
     ref_q = book["GPT-5"]["Question"].map(key).values
     same = (rl["question"].map(key).values == ref_q).mean()
     say(f"\nprocedure labels: {rl.procedure.nunique()} labels; question text matches by position for {100 * same:.1f}%")
-    proc = rl["procedure"].values
+    assert same == 1.0, "Question order differs between ratings and evaluation inputs"
+    proc = group_procedures(rl["procedure"]).values
+    assert len(pd.unique(proc)) == 30, "Expected the 30 Table S1 procedure groups"
+    say("Procedure bootstrap: 30 procedures; lung chapters 17, 18A and 18B grouped together")
 groups = {p: np.flatnonzero(proc == p) for p in pd.unique(proc)} if proc is not None else None
 plist = list(groups) if groups else []
 
