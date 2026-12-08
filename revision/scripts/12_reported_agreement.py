@@ -17,7 +17,7 @@ assert matrix.shape==(305,3)
 alpha=module.krippendorff_alpha_interval(matrix)
 assert abs(alpha-meta["reproduced_RASRAG_alpha"])<1e-12
 assert round(alpha,3)==meta["reported_RASRAG_alpha"]
-print(f"RASRAG calibrated-score interval alpha: {alpha:.15f}; reported: {alpha:.3f}")
+print(f"RASRAG Krippendorff alpha (interval): {alpha:.15f}; reported: {alpha:.3f}")
 if a.out:
     a.out.mkdir(parents=True,exist_ok=True)
     shutil.copy2(source/"reported_alpha.csv",a.out/"krippendorff_alpha.csv")

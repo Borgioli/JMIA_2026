@@ -45,7 +45,7 @@ Paired differences use 10,000 bootstrap resamples with seed 2026. Agreement is a
 
 ## Reported agreement result
 
-**RASRAG’s calibrated-score Krippendorff α is 0.793**, with the paper’s reported 95% CI of 0.715–0.865. The historical code and saved calibrated matrix reproduce the point estimate as 0.7932715013. `agreement/reported_alpha.csv` contains the paper’s agreement table; `scripts/12_reported_agreement.py` verifies the RASRAG point estimate. The scope of verification and historical preprocessing/CI provenance are documented in [agreement/README.md](agreement/README.md).
+**RASRAG’s Krippendorff α is 0.793**, with the paper’s reported 95% CI of 0.715–0.865. The historical code and saved calibrated matrix reproduce the point estimate as 0.7932715013. `agreement/reported_alpha.csv` contains the paper’s agreement table; `scripts/12_reported_agreement.py` verifies the RASRAG point estimate. The scope of verification and historical preprocessing/CI provenance are documented in [agreement/README.md](agreement/README.md).
 
 The original totals remain the inputs for grade means, rubric distributions and paired comparisons. G1 checked the AI-assisted source review and agreed with all 45 classifications; item-specific clinical notes are recorded per item. Excluding Q127 gives a paired difference of 0.419; excluding Q074, Q103 and Q127 gives 0.386. These sensitivity analyses retain the original grades.
 
@@ -59,4 +59,4 @@ The packaged surgeon-statistics, corrected NVIDIA summary, Figure 9 summary and 
 
 ## Procedure-level sensitivity analysis
 
-The primary surgeon comparison remains RASRAG − reference = 0.43 points (95% question-bootstrap CI 0.18–0.67). Using the same 30-procedure grouping as Table S1, the procedure-level sensitivity interval is −0.02–0.84. It includes zero, indicating greater uncertainty after accounting for procedure grouping. Both the surgeon-grade and NVIDIA-score analyses use this grouping. The source ratings, model outputs, point estimates and reported calibrated agreement are unchanged. `results/bootstrap_metadata.json` records the resampling settings and validation.
+The primary surgeon comparison remains RASRAG − reference = 0.43 points (95% question-bootstrap CI 0.18–0.67). Using the same 30-procedure grouping as Table S1, the procedure-level sensitivity interval is −0.02–0.84. It includes zero, indicating greater uncertainty after accounting for procedure grouping. Both the surgeon-grade and NVIDIA-score analyses use this grouping. The source ratings, model outputs, point estimates and reported agreement are unchanged. `results/bootstrap_metadata.json` records the resampling settings and validation.
