@@ -1,6 +1,6 @@
-# JMAI R1 revision snapshot — v1.2-JMAI
+# JMAI R1 revision snapshot — v1.3-JMAI
 
-This snapshot adds the post-evaluation Q022 clarification, revised analysis data and scripts, and the source review to the code fixes and Q127 correction already in the repository. It freezes the available revision materials on 7 December 2026. The agreement analysis uses the paper’s historical calibrated ratings and reports RASRAG α = 0.793.
+This snapshot adds the post-evaluation Q022 clarification, revised analysis data and scripts, and the source review to the code fixes and Q127 correction already in the repository. It records the revision materials as of 8 December 2026, including the author-confirmed GPT-4o snapshot and G1’s check of all 45 Table S4 classifications. Benchmark data, stored model outputs, anonymized ratings, implementation and evaluation code, and revision-analysis materials are publicly available in this snapshot. The agreement analysis uses the paper’s historical calibrated ratings and reports RASRAG α = 0.793.
 
 ## Contents and provenance
 
@@ -16,7 +16,7 @@ This snapshot adds the post-evaluation Q022 clarification, revised analysis data
 | `data/fig9_inputs/`, `data/fig9_trials/` | Stored Figure 9 responses, per-question latency, original inclusion flags, and corrected-judge scores for κmax 1–30 (58 answered questions per setting, one judge trial). |
 | `agreement/` | Historical source, calibrated RASRAG matrix, paper agreement table and reproduction provenance. |
 | `results/` | Saved analysis tables from the revision. Trial summaries report the mean and sample SD of trial means. |
-| `source_review/` | Evidence and source locators for the 45 questions with absolute mean-grade difference ≥3, plus paired exclusion sensitivity analyses. Classification is AI-assisted and awaits author validation. |
+| `source_review/` | Evidence and source locators for the 45 questions with absolute mean-grade difference ≥3, plus paired exclusion sensitivity analyses. Classification is AI-assisted; G1, a surgeon who was also a grader, checked all 45 classifications and agreed (8 December 2026). |
 | `scripts/` | Analysis scripts; no model calls are needed to reproduce summaries from the supplied scores. |
 | `configuration.md` | Settings recorded in the manuscript and released code, with provenance limits. |
 | `manifest.sha256` | Checksums for the files in this revision package (excluding the manifest itself and generated reproduction outputs), plus the root benchmark and evaluation/retrieval code. |
@@ -39,7 +39,7 @@ python scripts/reference_mismatch_sensitivity.py
 python scripts/05_automated_eval_checks.py ragas ../ras_qa_rag_eval.xlsx --expected-n 303 --out reproduced/ragas
 ```
 
-For answer-length analyses, copy `data/ratings_long.csv` and `data/response_length_per_question.csv` into a new output directory, then run `python scripts/08_length_and_disagreements.py --dir <that-directory>`. Its review-set CSV contains empty classification fields for a fresh review; the completed provisional source review is in `source_review/Table_S4_evidence.csv`. The 178-item any-rater and 100-item majority-category diagnostic sets differ from the manuscript's 45-item absolute-difference set.
+For answer-length analyses, copy `data/ratings_long.csv` and `data/response_length_per_question.csv` into a new output directory, then run `python scripts/08_length_and_disagreements.py --dir <that-directory>`. Its review-set CSV contains empty classification fields for a fresh review; the completed source review, checked by G1, is in `source_review/Table_S4_evidence.csv`. The 178-item any-rater and 100-item majority-category diagnostic sets differ from the manuscript's 45-item absolute-difference set.
 
 Paired differences use 10,000 bootstrap resamples with seed 2026. Agreement is a separate historical calibrated-score analysis, documented in `agreement/README.md`. Procedure bootstraps and the descriptive distribution both use the 30 procedures in Table S1. Lung chapters 17, 18A and 18B form one procedure; `data/procedure_groups.csv` records the mapping from the original chapter labels.
 
@@ -47,7 +47,7 @@ Paired differences use 10,000 bootstrap resamples with seed 2026. Agreement is a
 
 **RASRAG’s calibrated-score Krippendorff α is 0.793**, with the paper’s reported 95% CI of 0.715–0.865. The historical code and saved calibrated matrix reproduce the point estimate as 0.7932715013. `agreement/reported_alpha.csv` contains the paper’s agreement table; `scripts/12_reported_agreement.py` verifies the RASRAG point estimate. The scope of verification and historical preprocessing/CI provenance are documented in [agreement/README.md](agreement/README.md).
 
-The original totals remain the inputs for grade means, rubric distributions and paired comparisons. The source review remains provisional, with clinical checks recorded per item. Excluding Q127 gives a paired difference of 0.419; excluding Q074, Q103 and Q127 gives 0.386. These sensitivity analyses retain the original grades.
+The original totals remain the inputs for grade means, rubric distributions and paired comparisons. G1 checked the AI-assisted source review and agreed with all 45 classifications; item-specific clinical notes are recorded per item. Excluding Q127 gives a paired difference of 0.419; excluding Q074, Q103 and Q127 gives 0.386. These sensitivity analyses retain the original grades.
 
 ## Historical configuration provenance
 

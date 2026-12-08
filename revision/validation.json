@@ -12,10 +12,10 @@
     "Reference mismatch exclusion sensitivity matches archived output",
     "Answer-length analysis produces 45-item absolute-difference review set and reported Spearman correlation",
     "Historical code and saved calibrated RASRAG matrix reproduce the reported alpha of 0.793",
-    "Both bootstrap analyses use 30 procedure groups matching every Table S1 count; surgeon primary CIs and all point estimates are unchanged"
+    "Both bootstrap analyses use 30 procedure groups matching every Table S1 count; surgeon primary CIs and all point estimates are unchanged",
+    "Author-confirmed GPT-4o snapshot and G1 review status included; no model outputs, grades or numerical results changed"
   ],
   "limitations": [
-    "Source-review classifications await author validation",
     "No new model generation or judging",
     "Historical run settings are not fully reconstructed"
   ],
@@ -27,5 +27,7 @@
       -0.02,
       0.84
     ]
-  }
+  },
+  "metadata_updated": "2026-12-08",
+  "clinical_check": "G1, a surgeon who also graded the answers, checked all 45 source-review classifications and agreed, 8 December 2026."
 }

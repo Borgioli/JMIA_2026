@@ -4,7 +4,7 @@ This table transcribes the revision manuscript settings and identifies the relea
 
 | Component | Setting | Evidence/location |
 | --- | --- | --- |
-| Code revision | Tag v1.2-JMAI; use git rev-parse v1.2-JMAI^{commit} to obtain its full commit ID | Repository tag |
+| Code revision | Tag v1.3-JMAI; use git rev-parse v1.3-JMAI^{commit} to obtain its full commit ID | Repository tag |
 | Benchmark | 305 evaluation items; Q127 original question restored in QA_for_surgeons; Q022 post-evaluation clarification in BenchMark. The original benchmark stores chapter labels; detailed locators are supplied for the source-review cases. | JMIA.xlsx; source_review/Table_S4_evidence.csv |
 | Source textbook | Ref. (29), online edition on AccessSurgery (McGraw Hill, 2023), chapters accessed 13 September 2024; 30 procedure chapters indexed as published; passages not redistributed | Section 2.1 |
 | Text units | RecursiveCharacterTextSplitter (langchain-text-splitters 0.3.6); STU 1,000 and BTU 10,000 characters, overlap 1 character; text split page by page | Manuscript Section 2.1; chunking source is not included in this tag |
@@ -16,13 +16,13 @@ This table transcribes the revision manuscript settings and identifies the relea
 | RASRAG prompt | System: “Answer the following query based on the provided text if useful, answer as if you were the one knowing and you were not reading an answer.” User: “{context} Query: {query} Answer:” | RAG/RASRAG.py |
 | RASRAG generation | Hugging Face transformers text-generation pipeline, bfloat16; max_new_tokens = 256, temperature = 0.2, repetition_penalty = 1.1 | RAG/RASRAG.py |
 | Open-weight generators | Hugging Face checkpoints named as in Table 1 (e.g., mistralai/Mistral-7B-Instruct-v0.3, google/medgemma-4b-it); checkpoint revisions not recorded (latest at the run date) | Table 1 |
-| API generators | Manuscript records gpt-5 and gemini-2.5-pro, provider defaults, August–September 2025. Exact GPT-4o snapshot and inference date are not recorded in this package. | Manuscript Section 2.5 |
+| API generators | Manuscript records gpt-5 and gemini-2.5-pro, provider defaults, August–September 2025. GPT-4o baseline: gpt-4o-2024-11-20, confirmed by the authors on 8 December 2026; exact inference date not recorded. | Manuscript Section 2.5 and Table S2; author confirmation during revision |
 | Embedding baselines | Linq-AI-Research/Linq-Embed-Mistral, intfloat/multilingual-e5-large-instruct, jinaai/jina-embeddings-v3; cosine similarity, top 5 passages; generator Llama-3.2-1B-Instruct | RAG/trad_cos_sim.py; RAG/embedding.py |
 | Baseline prompt and generation | “Answer the following query based on the provided text. Do not explain, just answer: {context} Query: {query} Answer:”; max_new_tokens = 75, temperature = 0.1, sampling on | RAG/trad_cos_sim.py |
 | RAGAS metrics | RAGAS 0.2.15: LLMContextPrecisionWithReference, LLMContextRecall, Faithfulness, ResponseRelevancy, SemanticSimilarity (embeddings: jina-embeddings-v3); one evaluation per configuration | eval/evaluation_RAG_ragas.py |
 | Judge model | Gemma3-27B (gemma3:27b-it-fp16) served with Ollama (Python client 0.4.8, server 0.6.8), August–September 2025; temperature set by RAGAS (10⁻⁸; 0.1 for Answer Accuracy); no output-token limit | Section 2.5 |
 | NVIDIA Answer Accuracy | RAGAS AnswerAccuracy, five trials on the same stored responses; surgical benchmark and second textbook re-judged with the corrected script in November 2026 (Ollama server 0.40.16); additional sources judged with gemma3:27b-it-q8_0 | eval/evaluation_RAG_nvidia.py; Section 2.5 |
-| Surgeon evaluation | Three graders; four anonymized responses per question in random order; question and chapter name shown, no source passage; 0–10 total score | JMIA.xlsx; Section 2.5 |
+| Surgeon evaluation | Three graders (G1–G3), who also double-checked the primary reference answers; four anonymized responses per question in random order; question and chapter name shown, no source passage during grading; 0–10 total score | JMIA.xlsx; Section 2.5 |
 | Generation hardware and timing | One AMD EPYC 7742 and one NVIDIA A100 (40 GB); 32–72B generators on four A100 (40 GB); questions run sequentially; timer started after model loading | Section 2.5 |
 | Evaluation hardware | One AMD EPYC 7742 and two NVIDIA A100 (40 GB) | Section 2.5 |
 | Main software versions | torch 2.6.0; transformers 4.51.3 and peft 0.15.2 (evaluation); sentence-transformers 3.4.1 (retrieval) and 4.1.0 (evaluation) | RAG/ and eval/requirements.txt |

@@ -94,5 +94,13 @@
       "sha256": "742b824416392062cd419d810d9a27c2aed27f3dd4029e743de2db322fc92050"
     }
   },
-  "input_csv_sha256": "b6ca0f665510cbe055f55a1189bc910dbc5b90cba12c7918c05fc27c8a1ee672"
+  "input_csv_sha256": "b6ca0f665510cbe055f55a1189bc910dbc5b90cba12c7918c05fc27c8a1ee672",
+  "clinical_check": {
+    "date": "2026-12-08",
+    "checked_by": "G1 (surgeon; also one of the three graders)",
+    "scope": "all 45 classifications, including the mixed label for Q232",
+    "result": "agreed with all classifications",
+    "independent_multi_surgeon_adjudication": false,
+    "grades_changed": false
+  }
 }
