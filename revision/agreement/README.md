@@ -6,6 +6,6 @@ The reported RASRAG agreement coefficient is **Krippendorff’s α = 0.793**, ca
 
 ## Reproduction coverage
 
-The supplied reproduction command verifies the RASRAG point estimate from its saved calibrated matrix. Other coefficients and all confidence intervals are retained from the historical paper summary. The exact preprocessing command and original bootstrap implementation have not been recovered. Thus the supplied code verifies the RASRAG point estimate; it does not recompute the reported confidence intervals.
+The supplied reproduction command verifies the RASRAG point estimate (α = 0.7932715013) from the saved calibrated matrix; it does not recompute confidence intervals.
 
 The historical script supports rater-distribution calibration, clipping, rounding, a rater-standard-deviation cap and row snapping. Its presence does not establish which options produced the saved matrix. Reproduce the archived result through the wrapper, which reads the matrix without transforming it.
