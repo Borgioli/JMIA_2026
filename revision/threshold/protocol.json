@@ -1,0 +1,31 @@
+{
+  "status": "complete and validated",
+  "analysis": "Re-judge all original step-2 threshold-sweep question/reference/response records with the corrected scoring script",
+  "configurations": 300,
+  "records": 18111,
+  "sampled_questions_per_configuration": 60,
+  "record_count_per_configuration": [
+    60,
+    61
+  ],
+  "duplicate_question_reference_records": 111,
+  "missing_context_records": 909,
+  "missing_context_handling": "Retain: Answer Accuracy uses question, response and reference; no retrieval-context requirement.",
+  "primary_population": "60 questions per configuration: exclude the 111 known Q127 mismatched duplicate-reference records; retain every stored response regardless of retrieved-context availability. All 18,111 original records are scored and archived, permitting an all-record sensitivity comparison.",
+  "trials": 1,
+  "judge": "gemma3:27b-it-fp16",
+  "ragas": "0.2.15",
+  "metric": "AnswerAccuracy",
+  "response_handling": "Keep all content words, normalize whitespace and remove explicit Answer:/Response:/A: labels using the same corrected script as Table 2 and Figure 9.",
+  "generation": "No regeneration",
+  "raw_source": "/eagle/tpc/koh/RASRAG/params_old",
+  "summary_source": "/eagle/tpc/koh/RASRAG/data/rasrag_params_full.csv",
+  "superseded_job": {
+    "id": "212317",
+    "reason": "Judge model cold loading exceeded the default five-minute server timeout before full evaluation. Replaced with explicit warm-up and twenty-minute loading timeout."
+  },
+  "job_ids": [
+    "212318"
+  ],
+  "input_workbook_sha256": "4194d2002b83cb7015bfd4631f933421265feead5f5d110aa6a09b69e8f734d3"
+}

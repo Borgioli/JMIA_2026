@@ -13,10 +13,11 @@
     "Answer-length analysis produces 45-item absolute-difference review set and reported Spearman correlation",
     "Historical code and saved calibrated RASRAG matrix reproduce the reported alpha of 0.793",
     "Both bootstrap analyses use 30 procedure groups matching every Table S1 count; surgeon primary CIs and all point estimates are unchanged",
-    "Author-confirmed GPT-4o snapshot and G1 review status included; no model outputs, grades or numerical results changed"
+    "Author-confirmed GPT-4o snapshot and G1 review status included; original surgeon ratings and primary comparisons preserved",
+    "Corrected threshold judging validated for all 18,111 original records; Figure 8 includes 18,000 records after the documented Q127 exclusion"
   ],
   "limitations": [
-    "No new model generation or judging",
+    "No new answer generation; threshold responses were re-judged with the corrected evaluator",
     "Historical run settings are not fully reconstructed"
   ],
   "agreement_verification_scope": "RASRAG point estimate from its saved calibrated matrix; original CI and preprocessing commands are not reconstructed",
@@ -29,5 +30,19 @@
     ]
   },
   "metadata_updated": "2026-12-08",
-  "clinical_check": "G1, a surgeon who also graded the answers, checked all 45 source-review classifications and agreed, 8 December 2026."
+  "clinical_check": "G1, a surgeon who also graded the answers, checked all 45 source-review classifications and agreed, 8 December 2026.",
+  "threshold_evaluation": {
+    "configurations": 300,
+    "original_records_scored": 18111,
+    "primary_questions_per_configuration": 60,
+    "primary_records": 18000,
+    "excluded_Q127_mismatched_duplicate_records": 111,
+    "Q127_exclusion_max_absolute_change": 0.011885245901639307,
+    "missing_context_records_retained": 798,
+    "trials": 1,
+    "judge": "gemma3:27b-it-fp16",
+    "metric": "RAGAS 0.2.15 AnswerAccuracy",
+    "response_generation_repeated": false,
+    "figure_8": "Mean and sample SD of configuration means at each threshold value; joint grid and question samples vary, so marginal summaries do not isolate causal threshold effects."
+  }
 }

@@ -30,9 +30,9 @@ This table transcribes the revision manuscript settings and identifies the relea
 
 ## Historical differences
 
-The May 2025 local retrieval source has BTU definitive threshold 6.5, STU uncertain threshold 2.0 and cap 20, while the released code has 6, 2.5 and 28. The available artifacts do not resolve which version produced every May 2025 answer. The Figure 9 sweep used thresholds 4/2/6/4/2 and κmax 1–30. The original step-2 threshold-grid outputs underlying Figures 7–8 are not included.
+The May 2025 local retrieval source has BTU definitive threshold 6.5, STU uncertain threshold 2.0 and cap 20, while the released code has 6, 2.5 and 28. The available artifacts do not resolve which version produced every May 2025 answer. The Figure 9 sweep used thresholds 4/2/6/4/2 and κmax 1–30. The recovered original step-2 threshold-sweep responses and corrected Figure 8 scores are included in `data/threshold_inputs.csv` and `data/threshold_trials/`; `threshold/` documents their provenance.
 
-The November 2026 re-judging used the corrected first-word handling, RAGAS 0.2.15 AnswerAccuracy, gemma3:27b-it-fp16 and Ollama server 0.40.16. The fixed evaluator is in `../eval/evaluation_RAG_nvidia.py`. Table 2 configurations have five trials; Figure 9 has one per setting. The package reproduces analysis of these stored scores; no new generation or judging was performed for the tag.
+The November 2026 re-judging used the corrected first-word handling, RAGAS 0.2.15 AnswerAccuracy, gemma3:27b-it-fp16 and Ollama server 0.40.16. The fixed evaluator is in `../eval/evaluation_RAG_nvidia.py`. Table 2 configurations have five trials; Figure 9 has one per setting. The December 2026 threshold correction re-judged all 300 original configurations with the same corrected evaluator and judge, one trial per configuration; no responses were regenerated. See `threshold/README.md`.
 
 ## Reported agreement analysis
 

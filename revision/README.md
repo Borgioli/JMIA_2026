@@ -1,4 +1,4 @@
-# JMAI R1 revision snapshot — v1.3-JMAI
+# JMAI R1 revision snapshot — v1.4-JMAI
 
 This snapshot adds the post-evaluation Q022 clarification, revised analysis data and scripts, and the source review to the code fixes and Q127 correction already in the repository. It records the revision materials as of 8 December 2026, including the author-confirmed GPT-4o snapshot and G1’s check of all 45 Table S4 classifications. Benchmark data, stored model outputs, anonymized ratings, implementation and evaluation code, and revision-analysis materials are publicly available in this snapshot. The agreement analysis uses the paper’s historical calibrated ratings and reports RASRAG α = 0.793.
 
@@ -23,7 +23,7 @@ This snapshot adds the post-evaluation Q022 clarification, revised analysis data
 
 For the three 303-item NVIDIA configurations (GPT-4o, Linq-Embed-Mistral and RASRAG+Mistral-7B), the stored inputs preserve the originally judged response version and exclude Q123/Q127. The other primary configurations contain 305 items; the second-book set contains 50. Trial files retain question and score; the corresponding input CSV stores the response and reference once. These inputs preserve evaluated wording, including Q127's historical mismatch. Use row order within each configuration, not question text alone, as an item key: Q123 and Q127 share a question in the evaluated data. For the 305-item configurations, row 1 is Q001 and row 305 is Q305.
 
-The cookbook, plants and safety rows and the raw threshold-grid runs behind Figures 7–8 are outside this re-judging package. The existing root `ras_qa_rag_eval.xlsx` and `eval/` files remain available for the original RAGAS and NVIDIA analyses. Full textbook corpora and retrieved passages are not included.
+The cookbook, plants and safety rows are outside this re-judging package. The original threshold-sweep QA responses, corrected scores and timing summary are included; see [the threshold evaluation](threshold/README.md). The existing root `ras_qa_rag_eval.xlsx` and `eval/` files remain available for the original RAGAS and NVIDIA analyses. Full textbook corpora and retrieved passages are not included.
 
 ## Reproduce the revised analyses
 
@@ -60,3 +60,7 @@ The packaged surgeon-statistics, corrected NVIDIA summary, Figure 9 summary and 
 ## Procedure-level sensitivity analysis
 
 The primary surgeon comparison remains RASRAG − reference = 0.43 points (95% question-bootstrap CI 0.18–0.67). Using the same 30-procedure grouping as Table S1, the procedure-level sensitivity interval is −0.02–0.84. It includes zero, indicating greater uncertainty after accounting for procedure grouping. Both the surgeon-grade and NVIDIA-score analyses use this grouping. The source ratings, model outputs, point estimates and reported agreement are unchanged. `results/bootstrap_metadata.json` records the resampling settings and validation.
+
+## Corrected Figure 8
+
+All 300 original threshold configurations were re-judged with the corrected scoring script. Figure 8 summarizes 60 questions per configuration after excluding the known Q127 mismatched duplicate reference, with all stored responses retained regardless of context availability. See [protocol and reproduction commands](threshold/README.md), [configuration results](results/threshold_configurations.csv), and [Figure 8](figures/Figure8.pdf). This update changes the threshold accuracy analysis; the primary comparisons and surgeon ratings are unchanged.

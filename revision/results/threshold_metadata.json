@@ -1,0 +1,14 @@
+{
+  "configurations": 300,
+  "original_records_scored": 18111,
+  "primary_questions_per_configuration": 60,
+  "primary_records": 18000,
+  "excluded_Q127_mismatched_duplicate_records": 111,
+  "Q127_exclusion_max_absolute_change": 0.011885245901639307,
+  "missing_context_records_retained": 798,
+  "trials": 1,
+  "judge": "gemma3:27b-it-fp16",
+  "metric": "RAGAS 0.2.15 AnswerAccuracy",
+  "response_generation_repeated": false,
+  "figure_8": "Mean and sample SD of configuration means at each threshold value; joint grid and question samples vary, so marginal summaries do not isolate causal threshold effects."
+}
