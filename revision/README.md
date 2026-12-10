@@ -1,4 +1,4 @@
-# JMAI R1 revision snapshot — v1.4-JMAI
+# JMAI R1 revision snapshot — v1.5-JMAI
 
 This snapshot adds the post-evaluation Q022 clarification, revised analysis data and scripts, and the source review to the code fixes and Q127 correction already in the repository. It records the revision materials as of 8 December 2026, including the author-confirmed GPT-4o snapshot and G1’s check of all 45 Table S4 classifications. Benchmark data, stored model outputs, anonymized ratings, implementation and evaluation code, and revision-analysis materials are publicly available in this snapshot. The agreement analysis uses the paper’s historical calibrated ratings and reports RASRAG α = 0.793.
 
