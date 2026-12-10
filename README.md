@@ -19,7 +19,7 @@ You may find the following documents:
 
 ![plot](./tab1.png)
 
-- **ras_qa_sample**, **ras_texbook_sample**: Also included in *JMIA.xlsx*, these are subsets of our dataset (specifically covering 3 procedures) made available to support the validity of our work.
+- **ras_qa_sample**, **ras_texbook_sample**: Also included in *JMIA.xlsx*, these are subsets of our dataset (specifically covering 3 procedures) made available to support the validity of our work. The textbook passages (here and in the `eval/` samples) are shortened to their opening words, marked […], to show the structure of the data without redistributing the copyrighted text.
 
 - **tree_creation_book.py**, **RASRAG.py**: The RASRAG code described in Section 1. These scripts were used to generate the evaluation inputs for the RASRAG results in Tables 1 & 2 of the manuscript.
 

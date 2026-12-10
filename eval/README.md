@@ -29,7 +29,7 @@ There are two CSV files:
 - `rag_cos_jina_sample.csv`: Classical retrieval with an embedding model and answer generation using [Llama-3.2-1B-Instruct](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct).
 - `rag_mistral7B_sample.csv`: Retrieval with our RankLLaMA+Tree-RAG method and answer generation using [Mistral-7B-Instruct-v0.3](https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3).
 
-Both methods are used to answer questions related to the three procedures of the textbook for validation. Sample evaluations are provided in this repository (e.g., `rag_cos_jina_sample_ragas_eval.xlsx`, `rag_mistral7B_sample_ragas_eval.xlsx`). The average metrics are shown below, with a variance (1σ) of around ±0.05.
+Both methods are used to answer questions related to the three procedures of the textbook for validation. Sample evaluations are provided in this repository (e.g., `rag_cos_jina_sample_ragas_eval.xlsx`, `rag_mistral7B_sample_ragas_eval.xlsx`). In these samples the retrieved textbook passages are shortened to their opening words (marked […]); the metrics were computed on the full passages. The average metrics are shown below, with a variance (1σ) of around ±0.05.
 
 | Model                    | Context Precision | Context Recall | Faithfullness | Answer Relevancy | Semantic Similarity |
 | ------------------------ | ----------------- | -------------- | ------------- | ---------------- | ------------------- |
